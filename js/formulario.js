@@ -126,7 +126,7 @@ document.addEventListener("DOMContentLoaded", () => {
             mostrarEstado(
                 "error",
                 "No pudimos enviar tu solicitud. Intenta de nuevo o escríbenos por " +
-                "WhatsApp al 725 690 9718 o a Atencionaclientes@institutoifae.com."
+                "WhatsApp al 722 805 5298 o a Atencionaclientes@institutoifae.com."
             );
         } finally {
             boton.disabled = false;
