@@ -1,0 +1,149 @@
+/* ==========================================================
+   IFAE - SISTEMA DE DISEÑO
+   Archivo: variables.css
+   Basado en el Manual de Identidad Corporativa
+   Versión: 2.0
+========================================================== */
+
+:root{
+
+    /*======================================================
+        IDENTIDAD CORPORATIVA
+    ======================================================*/
+
+    --color-primario: #003DA6;
+    --color-primario-hover: #002E7D;
+
+    --color-secundario: #0057D9;
+
+    --color-acento: #F79448;
+    --color-acento-hover: #E67E22;
+
+    --color-exito: #25D366;
+    --color-error: #D62828;
+    --color-alerta: #FFC107;
+
+    --color-blanco: #FFFFFF;
+
+    --color-negro: #1F1F1F;
+
+    --color-texto: #555555;
+
+    --color-gris-claro: #F6F7FA;
+
+    --color-borde: #E5E7EB;
+
+
+    /*======================================================
+        TIPOGRAFÍA
+        (Neo Sans sustituida por Montserrat)
+    ======================================================*/
+
+    --fuente-principal: 'Montserrat', sans-serif;
+
+
+    /*======================================================
+        PESOS
+    ======================================================*/
+
+    --peso-light:300;
+    --peso-regular:400;
+    --peso-medium:500;
+    --peso-semibold:600;
+    --peso-bold:700;
+    --peso-extra-bold:800;
+
+
+    /*======================================================
+        TAMAÑOS DE TEXTO
+    ======================================================*/
+
+    --texto-xs:.80rem;
+    --texto-sm:.95rem;
+    --texto-md:1rem;
+    --texto-lg:1.20rem;
+    --texto-xl:2rem;
+    --texto-xxl:3.5rem;
+
+
+    /*======================================================
+        ALTURAS
+    ======================================================*/
+
+    --header-altura:90px;
+
+    --header-scroll:72px;
+
+
+    /*======================================================
+        CONTENEDORES
+    ======================================================*/
+
+    --contenedor-maximo:1280px;
+
+    --ancho-texto:850px;
+
+
+    /*======================================================
+        BORDES
+    ======================================================*/
+
+    --radio-sm:8px;
+
+    --radio-md:12px;
+
+    --radio-lg:20px;
+
+    --radio-pill:999px;
+
+
+    /*======================================================
+        ESPACIADOS
+    ======================================================*/
+
+    --espacio-xs:8px;
+
+    --espacio-sm:16px;
+
+    --espacio-md:24px;
+
+    --espacio-lg:40px;
+
+    --espacio-xl:64px;
+
+    --espacio-xxl:100px;
+
+
+    /*======================================================
+        SOMBRAS
+    ======================================================*/
+
+    --sombra-sm:0 4px 12px rgba(0,0,0,.08);
+
+    --sombra-md:0 10px 25px rgba(0,0,0,.12);
+
+    --sombra-lg:0 18px 40px rgba(0,0,0,.18);
+
+
+    /*======================================================
+        TRANSICIONES
+    ======================================================*/
+
+    --transicion-rapida:.25s ease;
+
+    --transicion-normal:.40s ease;
+
+    --transicion-lenta:.60s ease;
+
+
+    /*======================================================
+        Z-INDEX
+    ======================================================*/
+
+    --z-header:1000;
+
+    --z-menu:1100;
+
+    --z-modal:2000;
+
+}

@@ -1,0 +1,388 @@
+/* ==========================================================
+   IFAE - ÁREAS DE ESPECIALIZACIÓN
+   Archivo: cursos.css
+========================================================== */
+
+
+/* ==========================================================
+   SECCIÓN PRINCIPAL
+========================================================== */
+
+.especialidades {
+    position: relative;
+
+    padding: 110px 0;
+
+    overflow: hidden;
+
+    background:
+        linear-gradient(
+            rgba(246, 248, 252, 0.96),
+            rgba(246, 248, 252, 0.96)
+        ),
+        linear-gradient(
+            90deg,
+            rgba(0, 61, 166, 0.04) 1px,
+            transparent 1px
+        ),
+        linear-gradient(
+            rgba(0, 61, 166, 0.04) 1px,
+            transparent 1px
+        );
+
+    background-size:
+        auto,
+        38px 38px,
+        38px 38px;
+}
+
+
+/* ==========================================================
+   DETALLE TÉCNICO DECORATIVO
+========================================================== */
+
+.especialidades-patron {
+    position: absolute;
+    top: -120px;
+    right: -110px;
+
+    width: 390px;
+    height: 390px;
+
+    border: 65px solid rgba(0, 61, 166, 0.035);
+    border-radius: 50%;
+
+    pointer-events: none;
+}
+
+.especialidades-patron::before,
+.especialidades-patron::after {
+    content: "";
+
+    position: absolute;
+
+    background: rgba(247, 148, 72, 0.13);
+}
+
+.especialidades-patron::before {
+    top: 50%;
+    left: -100px;
+
+    width: 190px;
+    height: 2px;
+}
+
+.especialidades-patron::after {
+    top: -70px;
+    left: 50%;
+
+    width: 2px;
+    height: 170px;
+}
+
+
+/* ==========================================================
+   ENCABEZADO
+========================================================== */
+
+.encabezado-seccion {
+    position: relative;
+
+    max-width: 800px;
+
+    margin: 0 auto 65px;
+
+    z-index: 1;
+}
+
+.titulo-especialidades {
+    margin-bottom: 20px;
+
+    color: #052b60;
+
+    font-size: clamp(2.3rem, 4vw, 3.6rem);
+    font-weight: var(--peso-bold);
+
+    letter-spacing: -0.04em;
+    line-height: 1.12;
+}
+
+.descripcion-especialidades {
+    max-width: 720px;
+
+    margin: auto;
+
+    color: #616b7b;
+
+    font-size: 1rem;
+    line-height: 1.75;
+}
+
+
+/* ==========================================================
+   GRID
+========================================================== */
+
+.especialidades-grid {
+    position: relative;
+
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 28px;
+
+    z-index: 1;
+}
+
+
+/* ==========================================================
+   TARJETA
+========================================================== */
+
+.tarjeta-especialidad {
+    position: relative;
+
+    display: flex;
+    flex-direction: column;
+
+    min-height: 390px;
+
+    padding: 42px 34px 32px;
+
+    overflow: hidden;
+
+    background: rgba(255, 255, 255, 0.97);
+
+    border: 1px solid var(--color-borde);
+    border-radius: 4px 24px 4px 24px;
+
+    box-shadow: 0 8px 22px rgba(17, 39, 73, 0.06);
+
+    transition:
+        transform var(--transicion-normal),
+        box-shadow var(--transicion-normal),
+        border-color var(--transicion-normal);
+}
+
+.tarjeta-especialidad::before {
+    content: "";
+
+    position: absolute;
+    right: -43px;
+    bottom: -43px;
+
+    width: 120px;
+    height: 120px;
+
+    border: 22px solid rgba(0, 61, 166, 0.035);
+    border-radius: 50%;
+
+    transition:
+        transform var(--transicion-normal),
+        border-color var(--transicion-normal);
+}
+
+.tarjeta-especialidad:hover {
+    transform: translateY(-10px);
+
+    border-color: rgba(247, 148, 72, 0.48);
+
+    box-shadow: 0 22px 46px rgba(17, 39, 73, 0.13);
+}
+
+.tarjeta-especialidad:hover::before {
+    transform: scale(1.18);
+
+    border-color: rgba(247, 148, 72, 0.09);
+}
+
+
+/* ==========================================================
+   LÍNEA SUPERIOR
+========================================================== */
+
+.tarjeta-linea {
+    position: absolute;
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 5px;
+
+    background: var(--color-primario);
+
+    transform-origin: left;
+
+    transition: background var(--transicion-normal);
+}
+
+.tarjeta-especialidad:hover .tarjeta-linea {
+    background: var(--color-acento);
+}
+
+
+/* ==========================================================
+   ICONO
+========================================================== */
+
+.especialidad-icono {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    width: 72px;
+    height: 72px;
+
+    margin-bottom: 30px;
+
+    background: rgba(0, 61, 166, 0.08);
+    color: var(--color-primario);
+
+    border: 1px solid rgba(0, 61, 166, 0.1);
+    border-radius: 4px 20px 4px 20px;
+
+    font-size: 1.85rem;
+
+    transition:
+        transform var(--transicion-normal),
+        background var(--transicion-normal),
+        color var(--transicion-normal);
+}
+
+.tarjeta-especialidad:hover .especialidad-icono {
+    background: var(--color-primario);
+    color: var(--color-blanco);
+
+    transform: rotate(-5deg) scale(1.08);
+}
+
+
+/* ==========================================================
+   NÚMERO
+========================================================== */
+
+.especialidad-numero {
+    position: absolute;
+    top: 38px;
+    right: 31px;
+
+    color: rgba(0, 61, 166, 0.11);
+
+    font-size: 2.2rem;
+    font-weight: var(--peso-extra-bold);
+
+    line-height: 1;
+}
+
+
+/* ==========================================================
+   TEXTO
+========================================================== */
+
+.tarjeta-especialidad h3 {
+    margin-bottom: 15px;
+
+    color: #052b60;
+
+    font-size: 1.18rem;
+    font-weight: var(--peso-bold);
+
+    line-height: 1.35;
+}
+
+.tarjeta-especialidad p {
+    margin-bottom: 28px;
+
+    color: #667080;
+
+    font-size: 0.9rem;
+    line-height: 1.75;
+}
+
+
+/* ==========================================================
+   ENLACE
+========================================================== */
+
+.especialidad-enlace {
+    display: inline-flex;
+    align-items: center;
+
+    gap: 10px;
+
+    margin-top: auto;
+
+    color: var(--color-primario);
+
+    font-size: 0.87rem;
+    font-weight: var(--peso-bold);
+}
+
+.especialidad-enlace i {
+    transition: transform var(--transicion-rapida);
+}
+
+.especialidad-enlace:hover {
+    color: var(--color-acento-hover);
+}
+
+.especialidad-enlace:hover i {
+    transform: translateX(6px);
+}
+
+
+/* ==========================================================
+   BOTÓN FINAL
+========================================================== */
+
+.especialidades-accion {
+    position: relative;
+
+    margin-top: 55px;
+
+    z-index: 1;
+}
+
+.boton-oferta-completa {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+
+    min-height: 57px;
+
+    gap: 12px;
+
+    padding: 0 31px;
+
+    background: var(--color-primario);
+    color: var(--color-blanco);
+
+    border: 1px solid var(--color-primario);
+    border-radius: var(--radio-md);
+
+    font-size: 0.91rem;
+    font-weight: var(--peso-semibold);
+
+    box-shadow: 0 10px 25px rgba(0, 61, 166, 0.2);
+
+    transition:
+        transform var(--transicion-rapida),
+        background var(--transicion-rapida),
+        box-shadow var(--transicion-rapida);
+}
+
+.boton-oferta-completa i {
+    transition: transform var(--transicion-rapida);
+}
+
+.boton-oferta-completa:hover {
+    background: var(--color-primario-hover);
+
+    transform: translateY(-3px);
+
+    box-shadow: 0 16px 32px rgba(0, 61, 166, 0.28);
+}
+
+.boton-oferta-completa:hover i {
+    transform: translateX(5px);
+}

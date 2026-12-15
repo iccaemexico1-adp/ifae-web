@@ -1,0 +1,209 @@
+/* ==========================================================
+   IFAE - LLAMADO A LA ACCIÓN
+   Archivo: cta.css
+========================================================== */
+
+.cta-inicio {
+    position: relative;
+
+    padding: 95px 0;
+
+    overflow: hidden;
+
+    background:
+        linear-gradient(
+            rgba(0, 40, 100, 0.94),
+            rgba(0, 61, 166, 0.94)
+        ),
+        url("../../img/fondos/fondo_azul.png");
+
+    background-position: center;
+    background-size: cover;
+}
+
+.cta-inicio::before {
+    content: "";
+
+    position: absolute;
+    inset: 0;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(255, 255, 255, 0.04) 1px,
+            transparent 1px
+        ),
+        linear-gradient(
+            rgba(255, 255, 255, 0.04) 1px,
+            transparent 1px
+        );
+
+    background-size: 42px 42px;
+
+    pointer-events: none;
+}
+
+.cta-inicio-patron {
+    position: absolute;
+    right: -115px;
+    top: 50%;
+
+    width: 360px;
+    height: 360px;
+
+    border: 60px solid rgba(255, 255, 255, 0.045);
+    border-radius: 50%;
+
+    transform: translateY(-50%);
+
+    pointer-events: none;
+}
+
+.cta-inicio-patron::before,
+.cta-inicio-patron::after {
+    content: "";
+
+    position: absolute;
+
+    background: rgba(247, 148, 72, 0.22);
+}
+
+.cta-inicio-patron::before {
+    top: 50%;
+    left: -110px;
+
+    width: 220px;
+    height: 2px;
+}
+
+.cta-inicio-patron::after {
+    top: -80px;
+    left: 50%;
+
+    width: 2px;
+    height: 190px;
+}
+
+.cta-inicio-contenido {
+    position: relative;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    gap: 60px;
+
+    z-index: 1;
+}
+
+.cta-inicio-texto {
+    max-width: 780px;
+}
+
+.cta-inicio-etiqueta {
+    display: inline-flex;
+    align-items: center;
+
+    min-height: 35px;
+
+    padding: 0 16px;
+
+    margin-bottom: 20px;
+
+    background: rgba(247, 148, 72, 0.14);
+    color: var(--color-acento);
+
+    border: 1px solid rgba(247, 148, 72, 0.22);
+    border-radius: var(--radio-pill);
+
+    font-size: 0.74rem;
+    font-weight: var(--peso-bold);
+
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+}
+
+.cta-inicio-etiqueta::before {
+    content: "";
+
+    width: 8px;
+    height: 8px;
+
+    margin-right: 9px;
+
+    background: var(--color-acento);
+
+    border-radius: 50%;
+}
+
+.cta-inicio h2 {
+    max-width: 760px;
+
+    margin-bottom: 18px;
+
+    color: var(--color-blanco);
+
+    font-size: clamp(2.4rem, 4.6vw, 4.4rem);
+    font-weight: var(--peso-bold);
+
+    letter-spacing: -0.05em;
+    line-height: 1.08;
+}
+
+.cta-inicio p {
+    max-width: 680px;
+
+    color: rgba(255, 255, 255, 0.76);
+
+    font-size: 1rem;
+    line-height: 1.75;
+}
+
+.cta-inicio-boton {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+
+    min-height: 58px;
+
+    gap: 12px;
+
+    padding: 0 31px;
+
+    flex-shrink: 0;
+
+    background: var(--color-acento);
+    color: var(--color-blanco);
+
+    border: 1px solid var(--color-acento);
+    border-radius: var(--radio-md);
+
+    font-size: 0.9rem;
+    font-weight: var(--peso-semibold);
+
+    box-shadow: 0 14px 30px rgba(0, 0, 0, 0.18);
+
+    transition:
+        transform var(--transicion-rapida),
+        background var(--transicion-rapida),
+        border-color var(--transicion-rapida),
+        box-shadow var(--transicion-rapida);
+}
+
+.cta-inicio-boton i {
+    transition: transform var(--transicion-rapida);
+}
+
+.cta-inicio-boton:hover {
+    background: var(--color-acento-hover);
+
+    border-color: var(--color-acento-hover);
+
+    transform: translateY(-3px);
+
+    box-shadow: 0 18px 36px rgba(0, 0, 0, 0.24);
+}
+
+.cta-inicio-boton:hover i {
+    transform: translateX(5px);
+}

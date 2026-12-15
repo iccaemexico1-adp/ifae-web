@@ -1,0 +1,458 @@
+/* ==========================================================
+   IFAE - PÁGINA GALERÍA
+   Archivo: pagina-galeria.css
+========================================================== */
+
+
+/* ==========================================================
+   PORTADA
+========================================================== */
+
+.portada-galeria {
+    position: relative;
+
+    padding: 110px 0;
+
+    overflow: hidden;
+
+    background:
+        linear-gradient(
+            rgba(0, 40, 100, 0.94),
+            rgba(0, 61, 166, 0.94)
+        ),
+        url("../../img/fondos/fondo_azul.png");
+
+    background-position: center;
+    background-size: cover;
+}
+
+.portada-galeria::before {
+    content: "";
+
+    position: absolute;
+    inset: 0;
+
+    opacity: 0.12;
+
+    background-image:
+        linear-gradient(
+            rgba(255, 255, 255, 0.14) 1px,
+            transparent 1px
+        ),
+        linear-gradient(
+            90deg,
+            rgba(255, 255, 255, 0.14) 1px,
+            transparent 1px
+        );
+
+    background-size: 42px 42px;
+}
+
+.portada-galeria-patron {
+    position: absolute;
+    right: -110px;
+    bottom: -160px;
+
+    width: 430px;
+    height: 430px;
+
+    border: 75px solid rgba(255, 255, 255, 0.05);
+    border-radius: 50%;
+}
+
+.portada-galeria-contenido {
+    position: relative;
+
+    max-width: 840px;
+
+    z-index: 1;
+}
+
+.portada-galeria-etiqueta {
+    display: inline-flex;
+    align-items: center;
+
+    min-height: 35px;
+
+    padding: 0 16px;
+
+    margin-bottom: 22px;
+
+    background: rgba(247, 148, 72, 0.15);
+    color: var(--color-acento);
+
+    border-radius: var(--radio-pill);
+
+    font-size: 0.74rem;
+    font-weight: var(--peso-bold);
+
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+}
+
+.portada-galeria-etiqueta::before {
+    content: "";
+
+    width: 8px;
+    height: 8px;
+
+    margin-right: 9px;
+
+    background: var(--color-acento);
+
+    border-radius: 50%;
+}
+
+.portada-galeria h1 {
+    margin-bottom: 24px;
+
+    color: var(--color-blanco);
+
+    font-size: clamp(3rem, 6vw, 5.5rem);
+    font-weight: var(--peso-bold);
+
+    letter-spacing: -0.055em;
+    line-height: 1.02;
+}
+
+.portada-galeria h1 span {
+    color: var(--color-acento);
+}
+
+.portada-galeria p {
+    max-width: 720px;
+
+    margin-bottom: 34px;
+
+    color: rgba(255, 255, 255, 0.78);
+
+    font-size: 1.05rem;
+    line-height: 1.75;
+}
+
+.boton-portada-galeria {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+
+    min-height: 55px;
+
+    gap: 11px;
+
+    padding: 0 28px;
+
+    background: var(--color-acento);
+    color: var(--color-blanco);
+
+    border-radius: var(--radio-md);
+
+    font-size: 0.9rem;
+    font-weight: var(--peso-semibold);
+
+    transition:
+        transform var(--transicion-rapida),
+        background var(--transicion-rapida);
+}
+
+.boton-portada-galeria:hover {
+    background: var(--color-acento-hover);
+
+    transform: translateY(-3px);
+}
+
+
+/* ==========================================================
+   INTRODUCCIÓN
+========================================================== */
+
+.introduccion-galeria {
+    padding: 95px 0 65px;
+
+    background: var(--color-blanco);
+}
+
+.introduccion-galeria-contenido {
+    max-width: 790px;
+
+    text-align: center;
+}
+
+.introduccion-galeria h2 {
+    margin-bottom: 18px;
+
+    color: #052b60;
+
+    font-size: clamp(2.4rem, 4vw, 3.7rem);
+    font-weight: var(--peso-bold);
+
+    letter-spacing: -0.045em;
+}
+
+.introduccion-galeria p {
+    color: #626d7d;
+
+    line-height: 1.8;
+}
+
+
+/* ==========================================================
+   GALERÍA COMPLETA
+========================================================== */
+
+.galeria-completa {
+    scroll-margin-top: 130px;
+
+    padding: 45px 0 110px;
+
+    background:
+        linear-gradient(
+            rgba(255, 255, 255, 0.94),
+            rgba(255, 255, 255, 0.94)
+        ),
+        url("../../img/fondos/fondo_blanco.png");
+
+    background-size: cover;
+}
+
+.galeria-completa-encabezado {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+
+    gap: 40px;
+
+    margin-bottom: 48px;
+}
+
+.galeria-completa-encabezado span {
+    display: block;
+
+    margin-bottom: 6px;
+
+    color: var(--color-acento-hover);
+
+    font-size: 0.74rem;
+    font-weight: var(--peso-bold);
+
+    letter-spacing: 0.07em;
+    text-transform: uppercase;
+}
+
+.galeria-completa-encabezado h2 {
+    color: #052b60;
+
+    font-size: clamp(2.2rem, 4vw, 3.5rem);
+
+    letter-spacing: -0.04em;
+}
+
+.galeria-completa-encabezado p {
+    max-width: 420px;
+
+    color: #687181;
+
+    font-size: 0.88rem;
+    line-height: 1.7;
+}
+
+
+/* ==========================================================
+   GRID
+========================================================== */
+
+.galeria-completa-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-auto-rows: 250px;
+
+    gap: 12px;
+}
+
+.galeria-foto {
+    position: relative;
+
+    display: block;
+
+    overflow: hidden;
+
+    background: #dfe6ef;
+
+    border-radius: 4px 18px 4px 18px;
+
+    box-shadow: 0 8px 22px rgba(17, 39, 73, 0.08);
+}
+
+.galeria-foto-doble {
+    grid-column: span 2;
+}
+
+.galeria-foto-alta {
+    grid-row: span 2;
+}
+
+.galeria-foto img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    transition:
+        transform 0.7s ease,
+        filter 0.7s ease;
+}
+
+
+/* ==========================================================
+   OVERLAY
+========================================================== */
+
+.galeria-foto-overlay {
+    position: absolute;
+    inset: 0;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: rgba(0, 40, 100, 0.1);
+
+    opacity: 0;
+
+    transition:
+        opacity var(--transicion-normal),
+        background var(--transicion-normal);
+}
+
+.galeria-foto-overlay i {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    width: 62px;
+    height: 62px;
+
+    color: var(--color-blanco);
+
+    background: rgba(0, 61, 166, 0.72);
+
+    border: 1px solid rgba(255, 255, 255, 0.65);
+    border-radius: 50%;
+
+    font-size: 1.2rem;
+
+    transform: scale(0.82) rotate(-10deg);
+
+    transition: transform var(--transicion-normal);
+}
+
+.galeria-foto:hover img {
+    transform: scale(1.06);
+
+    filter: saturate(1.07);
+}
+
+.galeria-foto:hover .galeria-foto-overlay {
+    opacity: 1;
+
+    background: rgba(0, 40, 100, 0.25);
+}
+
+.galeria-foto:hover .galeria-foto-overlay i {
+    transform: scale(1) rotate(0);
+}
+
+
+/* ==========================================================
+   CTA
+========================================================== */
+
+.cta-galeria {
+    padding: 85px 0;
+
+    background: #002864;
+}
+
+.cta-galeria-contenido {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    gap: 50px;
+}
+
+.cta-galeria-contenido > div:first-child {
+    max-width: 760px;
+}
+
+.cta-galeria span {
+    display: block;
+
+    margin-bottom: 9px;
+
+    color: var(--color-acento);
+
+    font-size: 0.74rem;
+    font-weight: var(--peso-bold);
+
+    letter-spacing: 0.07em;
+    text-transform: uppercase;
+}
+
+.cta-galeria h2 {
+    margin-bottom: 15px;
+
+    color: var(--color-blanco);
+
+    font-size: clamp(2rem, 4vw, 3.3rem);
+
+    letter-spacing: -0.04em;
+}
+
+.cta-galeria p {
+    color: rgba(255, 255, 255, 0.7);
+
+    line-height: 1.7;
+}
+
+.cta-galeria-botones {
+    display: flex;
+    align-items: center;
+
+    gap: 12px;
+
+    flex-shrink: 0;
+}
+
+.cta-galeria-principal,
+.cta-galeria-secundario {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+
+    min-height: 55px;
+
+    gap: 10px;
+
+    padding: 0 27px;
+
+    border-radius: var(--radio-md);
+
+    font-size: 0.87rem;
+    font-weight: var(--peso-semibold);
+}
+
+.cta-galeria-principal {
+    background: var(--color-acento);
+    color: var(--color-blanco);
+}
+
+.cta-galeria-secundario {
+    color: var(--color-blanco);
+
+    border: 1px solid rgba(255, 255, 255, 0.55);
+}
+
+.cta-galeria-principal:hover,
+.cta-galeria-secundario:hover {
+    transform: translateY(-3px);
+}

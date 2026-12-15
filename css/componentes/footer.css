@@ -1,0 +1,298 @@
+/* ==========================================================
+   IFAE - FOOTER
+   Archivo: footer.css
+========================================================== */
+
+
+/* ==========================================================
+   CONTENEDOR PRINCIPAL
+========================================================== */
+
+.footer {
+    position: relative;
+
+    background:
+        linear-gradient(
+            rgba(0, 29, 76, 0.97),
+            rgba(0, 29, 76, 0.97)
+        ),
+        url("../../img/fondos/fondo_azul.png");
+
+    background-position: center;
+    background-size: cover;
+
+    color: var(--color-blanco);
+}
+
+.footer-linea {
+    width: 100%;
+    height: 4px;
+
+    background: var(--color-acento);
+}
+
+
+/* ==========================================================
+   GRID
+========================================================== */
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 1.35fr 0.8fr 1fr 1.1fr;
+
+    gap: 55px;
+
+    padding-top: 80px;
+    padding-bottom: 70px;
+}
+
+
+/* ==========================================================
+   MARCA
+========================================================== */
+
+.footer-logo {
+    display: inline-block;
+
+    width: 285px;
+
+    margin-bottom: 25px;
+}
+
+.footer-logo img {
+    width: 100%;
+    height: auto;
+}
+
+.footer-eslogan {
+    margin-bottom: 14px;
+
+    color: var(--color-blanco);
+
+    font-size: 1rem;
+    font-weight: var(--peso-bold);
+
+    line-height: 1.5;
+}
+
+.footer-descripcion {
+    max-width: 370px;
+
+    color: rgba(255, 255, 255, 0.67);
+
+    font-size: 0.86rem;
+    line-height: 1.75;
+}
+
+
+/* ==========================================================
+   TÍTULOS
+========================================================== */
+
+.footer-columna h2 {
+    position: relative;
+
+    margin-bottom: 27px;
+    padding-bottom: 13px;
+
+    color: var(--color-blanco);
+
+    font-size: 0.98rem;
+    font-weight: var(--peso-bold);
+}
+
+.footer-columna h2::after {
+    content: "";
+
+    position: absolute;
+    left: 0;
+    bottom: 0;
+
+    width: 38px;
+    height: 3px;
+
+    background: var(--color-acento);
+
+    border-radius: var(--radio-pill);
+}
+
+
+/* ==========================================================
+   ENLACES
+========================================================== */
+
+.footer-enlaces {
+    display: grid;
+
+    gap: 13px;
+}
+
+.footer-enlaces a {
+    position: relative;
+
+    display: inline-flex;
+    align-items: center;
+
+    color: rgba(255, 255, 255, 0.68);
+
+    font-size: 0.84rem;
+
+    transition:
+        color var(--transicion-rapida),
+        transform var(--transicion-rapida);
+}
+
+.footer-enlaces a::before {
+    content: "";
+
+    width: 0;
+    height: 2px;
+
+    margin-right: 0;
+
+    background: var(--color-acento);
+
+    transition:
+        width var(--transicion-rapida),
+        margin-right var(--transicion-rapida);
+}
+
+.footer-enlaces a:hover {
+    color: var(--color-blanco);
+
+    transform: translateX(3px);
+}
+
+.footer-enlaces a:hover::before {
+    width: 12px;
+
+    margin-right: 8px;
+}
+
+
+/* ==========================================================
+   CONTACTO
+========================================================== */
+
+.footer-contacto {
+    display: grid;
+
+    gap: 18px;
+}
+
+.footer-contacto li {
+    display: grid;
+    grid-template-columns: 28px 1fr;
+    align-items: start;
+
+    gap: 9px;
+
+    color: rgba(255, 255, 255, 0.68);
+
+    font-size: 0.82rem;
+    line-height: 1.6;
+}
+
+.footer-contacto i {
+    margin-top: 4px;
+
+    color: var(--color-acento);
+
+    font-size: 0.92rem;
+}
+
+.footer-contacto a {
+    color: rgba(255, 255, 255, 0.68);
+}
+
+.footer-contacto a:hover {
+    color: var(--color-blanco);
+}
+
+
+/* ==========================================================
+   REDES SOCIALES
+========================================================== */
+
+.footer-redes {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+
+    gap: 10px;
+
+    margin-top: 29px;
+}
+
+.footer-redes a {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    width: 42px;
+    height: 42px;
+
+    background: rgba(255, 255, 255, 0.08);
+    color: var(--color-blanco);
+
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 50%;
+
+    font-size: 0.95rem;
+
+    transition:
+        transform var(--transicion-rapida),
+        background var(--transicion-rapida),
+        border-color var(--transicion-rapida);
+}
+
+.footer-redes a:hover {
+    background: var(--color-acento);
+
+    border-color: var(--color-acento);
+
+    transform: translateY(-4px);
+}
+
+
+/* ==========================================================
+   PARTE INFERIOR
+========================================================== */
+
+.footer-inferior {
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+
+    background: rgba(0, 18, 51, 0.32);
+}
+
+.footer-inferior-contenido {
+    min-height: 76px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    gap: 30px;
+}
+
+.footer-inferior p {
+    color: rgba(255, 255, 255, 0.56);
+
+    font-size: 0.76rem;
+    line-height: 1.5;
+}
+
+.footer-inferior p:last-child {
+    text-align: right;
+}
+
+.footer-inferior a {
+    color: rgba(255, 255, 255, 0.78);
+
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.footer-inferior a:hover {
+    color: var(--color-acento);
+}

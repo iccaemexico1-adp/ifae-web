@@ -1,0 +1,719 @@
+/* ==========================================================
+   IFAE - PÁGINA DE CURSOS
+   Archivo: pagina-cursos.css
+========================================================== */
+
+
+/* ==========================================================
+   PORTADA
+========================================================== */
+
+.portada-cursos {
+    position: relative;
+
+    padding: 105px 0;
+
+    overflow: hidden;
+
+    background:
+        linear-gradient(
+            120deg,
+            rgba(0, 40, 100, 0.98),
+            rgba(0, 61, 166, 0.9)
+        );
+}
+
+.portada-cursos::before {
+    content: "";
+
+    position: absolute;
+    inset: 0;
+
+    opacity: 0.16;
+
+    background-image:
+        linear-gradient(
+            rgba(255, 255, 255, 0.16) 1px,
+            transparent 1px
+        ),
+        linear-gradient(
+            90deg,
+            rgba(255, 255, 255, 0.16) 1px,
+            transparent 1px
+        );
+
+    background-size: 42px 42px;
+}
+
+.portada-cursos-patron {
+    position: absolute;
+    right: -90px;
+    bottom: -150px;
+
+    width: 430px;
+    height: 430px;
+
+    border: 75px solid rgba(255, 255, 255, 0.06);
+    border-radius: 50%;
+}
+
+.portada-cursos-contenido {
+    position: relative;
+
+    max-width: 850px;
+
+    z-index: 1;
+}
+
+.portada-etiqueta {
+    display: inline-flex;
+    align-items: center;
+
+    min-height: 35px;
+
+    padding: 0 16px;
+
+    margin-bottom: 23px;
+
+    background: rgba(255, 255, 255, 0.12);
+    color: var(--color-blanco);
+
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    border-radius: var(--radio-pill);
+
+    font-size: 0.74rem;
+    font-weight: var(--peso-bold);
+
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+}
+
+.portada-etiqueta::before {
+    content: "";
+
+    width: 8px;
+    height: 8px;
+
+    margin-right: 9px;
+
+    background: var(--color-acento);
+
+    border-radius: 50%;
+}
+
+.portada-cursos h1 {
+    max-width: 800px;
+
+    margin-bottom: 25px;
+
+    color: var(--color-blanco);
+
+    font-size: clamp(3rem, 6vw, 5.6rem);
+    font-weight: var(--peso-bold);
+
+    letter-spacing: -0.055em;
+    line-height: 1;
+}
+
+.portada-cursos h1 span {
+    color: var(--color-acento);
+}
+
+.portada-cursos p {
+    max-width: 720px;
+
+    margin-bottom: 35px;
+
+    color: rgba(255, 255, 255, 0.8);
+
+    font-size: 1.04rem;
+    line-height: 1.75;
+}
+
+.portada-cursos-botones {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+
+    gap: 17px;
+}
+
+.boton-portada {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+
+    min-height: 55px;
+
+    gap: 11px;
+
+    padding: 0 28px;
+
+    border-radius: var(--radio-md);
+
+    font-size: 0.9rem;
+    font-weight: var(--peso-semibold);
+
+    transition:
+        transform var(--transicion-rapida),
+        background var(--transicion-rapida),
+        color var(--transicion-rapida),
+        border-color var(--transicion-rapida);
+}
+
+.boton-portada:hover {
+    transform: translateY(-3px);
+}
+
+.boton-portada-principal {
+    background: var(--color-acento);
+    color: var(--color-blanco);
+
+    border: 1px solid var(--color-acento);
+}
+
+.boton-portada-principal:hover {
+    background: var(--color-acento-hover);
+
+    border-color: var(--color-acento-hover);
+}
+
+.boton-portada-secundario {
+    background: transparent;
+    color: var(--color-blanco);
+
+    border: 1px solid rgba(255, 255, 255, 0.55);
+}
+
+.boton-portada-secundario:hover {
+    background: var(--color-blanco);
+    color: var(--color-primario);
+
+    border-color: var(--color-blanco);
+}
+
+
+/* ==========================================================
+   NAVEGACIÓN DE CATEGORÍAS
+========================================================== */
+
+.navegacion-categorias {
+    position: sticky;
+    top: var(--header-altura);
+
+    background: var(--color-blanco);
+
+    border-bottom: 1px solid var(--color-borde);
+
+    box-shadow: 0 5px 16px rgba(17, 39, 73, 0.05);
+
+    z-index: 100;
+}
+
+.categorias-contenedor {
+    display: flex;
+    align-items: center;
+
+    overflow-x: auto;
+
+    scrollbar-width: none;
+}
+
+.categorias-contenedor::-webkit-scrollbar {
+    display: none;
+}
+
+.categorias-contenedor a {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+
+    min-height: 65px;
+
+    padding: 0 22px;
+
+    flex-shrink: 0;
+
+    color: #455065;
+
+    border-bottom: 3px solid transparent;
+
+    font-size: 0.82rem;
+    font-weight: var(--peso-semibold);
+}
+
+.categorias-contenedor a:hover {
+    color: var(--color-primario);
+
+    border-bottom-color: var(--color-acento);
+}
+
+
+/* ==========================================================
+   CATEGORÍAS
+========================================================== */
+
+.categoria-cursos {
+    scroll-margin-top: 150px;
+
+    padding: 105px 0;
+
+    background: var(--color-blanco);
+}
+
+.categoria-cursos.categoria-alternativa {
+    background:
+        linear-gradient(
+            rgba(246, 248, 252, 0.97),
+            rgba(246, 248, 252, 0.97)
+        ),
+        linear-gradient(
+            90deg,
+            rgba(0, 61, 166, 0.035) 1px,
+            transparent 1px
+        ),
+        linear-gradient(
+            rgba(0, 61, 166, 0.035) 1px,
+            transparent 1px
+        );
+
+    background-size:
+        auto,
+        40px 40px,
+        40px 40px;
+}
+
+
+/* ==========================================================
+   ENCABEZADO DE CATEGORÍA
+========================================================== */
+
+.categoria-encabezado {
+    display: flex;
+    align-items: center;
+
+    max-width: 900px;
+
+    gap: 25px;
+
+    margin-bottom: 55px;
+}
+
+.categoria-icono {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    width: 85px;
+    height: 85px;
+
+    flex-shrink: 0;
+
+    background: var(--color-primario);
+    color: var(--color-blanco);
+
+    border-radius: 5px 26px 5px 26px;
+
+    box-shadow: 0 13px 27px rgba(0, 61, 166, 0.19);
+
+    font-size: 2rem;
+}
+
+.categoria-encabezado span {
+    display: block;
+
+    margin-bottom: 4px;
+
+    color: var(--color-acento-hover);
+
+    font-size: 0.74rem;
+    font-weight: var(--peso-bold);
+
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.categoria-encabezado h2 {
+    margin-bottom: 8px;
+
+    color: #052b60;
+
+    font-size: clamp(2rem, 3.5vw, 3.25rem);
+    font-weight: var(--peso-bold);
+
+    letter-spacing: -0.04em;
+}
+
+.categoria-encabezado p {
+    color: #626d7e;
+
+    font-size: 0.95rem;
+    line-height: 1.65;
+}
+
+
+/* ==========================================================
+   GRID DE CURSOS
+========================================================== */
+
+.cursos-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 28px;
+}
+
+.cursos-grid.curso-unico {
+    grid-template-columns: minmax(0, 720px);
+}
+
+
+/* ==========================================================
+   TARJETA DE CURSO
+========================================================== */
+
+.tarjeta-curso {
+    position: relative;
+
+    display: flex;
+    flex-direction: column;
+
+    min-height: 500px;
+
+    padding: 35px;
+
+    overflow: hidden;
+
+    background: var(--color-blanco);
+
+    border: 1px solid var(--color-borde);
+    border-radius: 5px 26px 5px 26px;
+
+    box-shadow: 0 9px 24px rgba(17, 39, 73, 0.06);
+
+    transition:
+        transform var(--transicion-normal),
+        box-shadow var(--transicion-normal),
+        border-color var(--transicion-normal);
+}
+
+.tarjeta-curso::before {
+    content: "";
+
+    position: absolute;
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 5px;
+
+    background: var(--color-primario);
+
+    transition: background var(--transicion-normal);
+}
+
+.tarjeta-curso::after {
+    content: "";
+
+    position: absolute;
+    right: -55px;
+    bottom: -55px;
+
+    width: 150px;
+    height: 150px;
+
+    border: 28px solid rgba(0, 61, 166, 0.035);
+    border-radius: 50%;
+
+    pointer-events: none;
+}
+
+.tarjeta-curso:hover {
+    transform: translateY(-8px);
+
+    border-color: rgba(247, 148, 72, 0.45);
+
+    box-shadow: 0 22px 46px rgba(17, 39, 73, 0.13);
+}
+
+.tarjeta-curso:hover::before {
+    background: var(--color-acento);
+}
+
+
+/* ==========================================================
+   NÚMERO
+========================================================== */
+
+.curso-numero {
+    position: absolute;
+    top: 32px;
+    right: 31px;
+
+    color: rgba(0, 61, 166, 0.1);
+
+    font-size: 2.5rem;
+    font-weight: var(--peso-extra-bold);
+
+    line-height: 1;
+}
+
+
+/* ==========================================================
+   ICONO
+========================================================== */
+
+.curso-icono {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    width: 68px;
+    height: 68px;
+
+    margin-bottom: 27px;
+
+    background: rgba(0, 61, 166, 0.08);
+    color: var(--color-primario);
+
+    border-radius: 4px 19px 4px 19px;
+
+    font-size: 1.7rem;
+
+    transition:
+        transform var(--transicion-normal),
+        background var(--transicion-normal),
+        color var(--transicion-normal);
+}
+
+.tarjeta-curso:hover .curso-icono {
+    background: var(--color-primario);
+    color: var(--color-blanco);
+
+    transform: rotate(-5deg) scale(1.06);
+}
+
+
+/* ==========================================================
+   CONTENIDO
+========================================================== */
+
+.curso-contenido {
+    position: relative;
+
+    z-index: 1;
+}
+
+.curso-categoria {
+    display: inline-block;
+
+    margin-bottom: 12px;
+
+    color: var(--color-acento-hover);
+
+    font-size: 0.7rem;
+    font-weight: var(--peso-bold);
+
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+}
+
+.curso-contenido h3 {
+    margin-bottom: 17px;
+
+    color: #052b60;
+
+    font-size: 1.25rem;
+    font-weight: var(--peso-bold);
+
+    line-height: 1.4;
+}
+
+.curso-contenido > p {
+    margin-bottom: 24px;
+
+    color: #667080;
+
+    font-size: 0.9rem;
+    line-height: 1.75;
+}
+
+.curso-caracteristicas {
+    display: grid;
+
+    gap: 10px;
+
+    margin-bottom: 27px;
+}
+
+.curso-caracteristicas li {
+    display: flex;
+    align-items: center;
+
+    gap: 10px;
+
+    color: #4e596a;
+
+    font-size: 0.82rem;
+}
+
+.curso-caracteristicas i {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    width: 21px;
+    height: 21px;
+
+    flex-shrink: 0;
+
+    background: rgba(0, 61, 166, 0.09);
+    color: var(--color-primario);
+
+    border-radius: 50%;
+
+    font-size: 0.6rem;
+}
+
+
+/* ==========================================================
+   ACCIONES
+========================================================== */
+
+.curso-acciones {
+    position: relative;
+
+    margin-top: auto;
+
+    z-index: 1;
+}
+
+.boton-curso {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+
+    min-height: 51px;
+
+    gap: 11px;
+
+    padding: 0 23px;
+
+    background: var(--color-primario);
+    color: var(--color-blanco);
+
+    border: 1px solid var(--color-primario);
+    border-radius: var(--radio-md);
+
+    font-size: 0.82rem;
+    font-weight: var(--peso-semibold);
+
+    transition:
+        transform var(--transicion-rapida),
+        background var(--transicion-rapida),
+        box-shadow var(--transicion-rapida);
+}
+
+.boton-curso i {
+    transition: transform var(--transicion-rapida);
+}
+
+.boton-curso:hover {
+    background: var(--color-primario-hover);
+
+    transform: translateY(-2px);
+
+    box-shadow: 0 11px 23px rgba(0, 61, 166, 0.22);
+}
+
+.boton-curso:hover i {
+    transform: translateX(5px);
+}
+
+
+/* ==========================================================
+   CTA
+========================================================== */
+
+.cta-cursos {
+    padding: 85px 0;
+
+    background: #002864;
+}
+
+.cta-cursos-contenido {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    gap: 50px;
+}
+
+.cta-cursos-contenido > div {
+    max-width: 750px;
+}
+
+.cta-cursos span {
+    display: block;
+
+    margin-bottom: 10px;
+
+    color: var(--color-acento);
+
+    font-size: 0.76rem;
+    font-weight: var(--peso-bold);
+
+    letter-spacing: 0.07em;
+    text-transform: uppercase;
+}
+
+.cta-cursos h2 {
+    margin-bottom: 14px;
+
+    color: var(--color-blanco);
+
+    font-size: clamp(2rem, 4vw, 3.2rem);
+    font-weight: var(--peso-bold);
+
+    letter-spacing: -0.04em;
+    line-height: 1.18;
+}
+
+.cta-cursos p {
+    color: rgba(255, 255, 255, 0.72);
+
+    font-size: 0.93rem;
+    line-height: 1.7;
+}
+
+.cta-cursos-boton {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+
+    min-height: 56px;
+
+    gap: 11px;
+
+    padding: 0 28px;
+
+    flex-shrink: 0;
+
+    background: var(--color-acento);
+    color: var(--color-blanco);
+
+    border-radius: var(--radio-md);
+
+    font-size: 0.88rem;
+    font-weight: var(--peso-semibold);
+
+    transition:
+        transform var(--transicion-rapida),
+        background var(--transicion-rapida);
+}
+
+.cta-cursos-boton:hover {
+    background: var(--color-acento-hover);
+
+    transform: translateY(-3px);
+}

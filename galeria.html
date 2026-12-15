@@ -1,0 +1,933 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="description"
+        content="Galería de prácticas, proyectos, cursos e instalaciones del Instituto de Formación en Automatización y Electricidad."
+    >
+
+    <title>Galería | IFAE</title>
+
+
+    <!-- Google Fonts -->
+
+    <link
+        rel="preconnect"
+        href="https://fonts.googleapis.com"
+    >
+
+    <link
+        rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin
+    >
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet"
+    >
+
+
+    <!-- Font Awesome -->
+
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    >
+
+
+    <!-- CSS base -->
+
+    <link
+        rel="stylesheet"
+        href="css/base/variables.css"
+    >
+
+    <link
+        rel="stylesheet"
+        href="css/base/estilos.css"
+    >
+
+    <link
+        rel="stylesheet"
+        href="css/base/utilidades.css"
+    >
+
+
+    <!-- Componentes generales -->
+
+    <link
+        rel="stylesheet"
+        href="css/componentes/header.css"
+    >
+
+    <link
+        rel="stylesheet"
+        href="css/componentes/footer.css"
+    >
+
+
+    <!-- Página Galería -->
+
+    <link
+        rel="stylesheet"
+        href="css/componentes/pagina-galeria.css"
+    >
+
+    <!-- Videos -->
+
+    <link
+        rel="stylesheet"
+        href="css/componentes/videos.css"
+    >
+
+
+    <!-- Responsive -->
+
+    <link
+        rel="stylesheet"
+        href="css/responsive.css"
+    >
+
+
+    <!-- JavaScript -->
+
+    <script
+        src="js/menu.js"
+        defer
+    ></script>
+
+</head>
+
+
+<body>
+
+    <!-- ==================================================
+         BARRA SUPERIOR
+    =================================================== -->
+
+    <div class="barra-superior">
+
+        <div class="contenedor barra-superior-contenido">
+
+            <p class="barra-mensaje">
+                Formación práctica para la industria actual
+            </p>
+
+            <div class="barra-contacto">
+
+                <a href="tel:+527228055298">
+
+                    <i class="fa-solid fa-phone"></i>
+
+                    722 805 5298
+
+                </a>
+
+                <a href="mailto:Atencionaclientes@institutoifae.com">
+
+                    <i class="fa-solid fa-envelope"></i>
+
+                    Atencionaclientes@institutoifae.com
+
+                </a>
+
+                <span>
+
+                    <i class="fa-solid fa-location-dot"></i>
+
+                    Colinas del Sol, Almoloya de Juárez, Edo. de México
+
+                </span>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- ==================================================
+         HEADER
+    =================================================== -->
+
+    <header
+        class="header"
+        id="header"
+    >
+
+        <div class="contenedor header-contenedor">
+
+            <a
+                href="index.html"
+                class="logo"
+                aria-label="Ir al inicio"
+            >
+
+                <img
+                    src="img/logos/logo_ifae_una_tinta_azul.png"
+                    alt="IFAE - Instituto de Formación en Automatización y Electricidad"
+                >
+
+            </a>
+
+
+            <button
+                class="boton-menu"
+                id="boton-menu"
+                type="button"
+                aria-label="Abrir menú de navegación"
+                aria-expanded="false"
+                aria-controls="menu-principal"
+            >
+
+                <span></span>
+                <span></span>
+                <span></span>
+
+            </button>
+
+
+            <nav
+                class="menu"
+                id="menu-principal"
+                aria-label="Navegación principal"
+            >
+
+                <ul>
+
+                    <li>
+                        <a href="index.html">
+                            Inicio
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="nosotros.html">
+                            Nosotros
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="cursos.html">
+                            Oferta Académica
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="certificaciones.html">
+                            Certificaciones
+                        </a>
+                    </li>
+
+                    <li>
+                        <a
+                            href="galeria.html"
+                            class="activo"
+                        >
+                            Galería
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="contacto.html">
+                            Contacto
+                        </a>
+                    </li>
+
+                </ul>
+
+            </nav>
+
+
+            <a
+                href="contacto.html"
+                class="boton-solicitar"
+            >
+                Solicitar información
+            </a>
+
+        </div>
+
+    </header>
+
+
+    <!-- ==================================================
+         CONTENIDO PRINCIPAL
+    =================================================== -->
+
+    <main>
+
+        <!-- ==============================================
+             PORTADA
+        =============================================== -->
+
+        <section class="portada-galeria">
+
+            <div
+                class="portada-galeria-patron"
+                aria-hidden="true"
+            ></div>
+
+            <div class="contenedor portada-galeria-contenido">
+
+                <span class="portada-galeria-etiqueta">
+                    Experiencias de formación
+                </span>
+
+                <h1>
+                    Galería de
+                    <span>IFAE</span>
+                </h1>
+
+                <p>
+                    Conoce algunas prácticas, proyectos, actividades,
+                    equipos e instalaciones relacionadas con la formación
+                    técnica de nuestros estudiantes.
+                </p>
+
+                <a
+                    href="#galeria-completa"
+                    class="boton-portada-galeria"
+                >
+
+                    Explorar fotografías
+
+                    <i class="fa-solid fa-arrow-down"></i>
+
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- ==============================================
+             INTRODUCCIÓN
+        =============================================== -->
+
+        <section class="introduccion-galeria">
+
+            <div class="contenedor introduccion-galeria-contenido">
+
+                <span class="etiqueta-seccion">
+                    Formación en acción
+                </span>
+
+                <h2>
+                    Práctica, tecnología y aprendizaje
+                </h2>
+
+                <p>
+                    Este espacio está preparado para compartir fotografías
+                    de cursos, laboratorios, prácticas eléctricas, proyectos
+                    de automatización, robótica, tableros y actividades
+                    realizadas dentro de IFAE.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- ==============================================
+             GALERÍA COMPLETA
+        =============================================== -->
+
+        <section
+            class="galeria-completa"
+            id="galeria-completa"
+        >
+
+            <div class="contenedor">
+
+                <div class="galeria-completa-encabezado">
+
+                    <div>
+
+                        <span>
+                            Proyectos y actividades
+                        </span>
+
+                        <h2>
+                            Nuestra galería
+                        </h2>
+
+                    </div>
+
+                    <p>
+                        Prácticas, tableros, cursos y actividades realizadas
+                        por nuestros estudiantes en las instalaciones de IFAE.
+                    </p>
+
+                </div>
+
+
+                <div class="galeria-completa-grid">
+
+                    <a
+                        href="img/proyectos/proyecto01.jpg"
+                        class="galeria-foto galeria-foto-doble"
+                        aria-label="Abrir fotografía 1"
+                    >
+
+                        <img
+                            src="img/proyectos/proyecto01.jpg"
+                            alt="Proyecto de automatización industrial en IFAE"
+                        >
+
+                        <span class="galeria-foto-overlay">
+
+                            <i class="fa-solid fa-magnifying-glass-plus"></i>
+
+                        </span>
+
+                    </a>
+
+
+                    <a
+                        href="img/proyectos/proyecto02.jpg"
+                        class="galeria-foto"
+                        aria-label="Abrir fotografía 2"
+                    >
+
+                        <img
+                            src="img/proyectos/proyecto02.jpg"
+                            alt="Práctica de electricidad en IFAE"
+                        >
+
+                        <span class="galeria-foto-overlay">
+
+                            <i class="fa-solid fa-magnifying-glass-plus"></i>
+
+                        </span>
+
+                    </a>
+
+
+                    <a
+                        href="img/proyectos/proyecto03.jpg"
+                        class="galeria-foto"
+                        aria-label="Abrir fotografía 3"
+                    >
+
+                        <img
+                            src="img/proyectos/proyecto03.jpg"
+                            alt="Armado de tablero eléctrico en IFAE"
+                        >
+
+                        <span class="galeria-foto-overlay">
+
+                            <i class="fa-solid fa-magnifying-glass-plus"></i>
+
+                        </span>
+
+                    </a>
+
+
+                    <a
+                        href="img/proyectos/proyecto04.jpg"
+                        class="galeria-foto galeria-foto-alta"
+                        aria-label="Abrir fotografía 4"
+                    >
+
+                        <img
+                            src="img/proyectos/proyecto04.jpg"
+                            alt="Proyecto de robótica en IFAE"
+                        >
+
+                        <span class="galeria-foto-overlay">
+
+                            <i class="fa-solid fa-magnifying-glass-plus"></i>
+
+                        </span>
+
+                    </a>
+
+
+                    <a
+                        href="img/proyectos/proyecto05.jpg"
+                        class="galeria-foto"
+                        aria-label="Abrir fotografía 5"
+                    >
+
+                        <img
+                            src="img/proyectos/proyecto05.jpg"
+                            alt="Proyecto eléctrico realizado en IFAE"
+                        >
+
+                        <span class="galeria-foto-overlay">
+
+                            <i class="fa-solid fa-magnifying-glass-plus"></i>
+
+                        </span>
+
+                    </a>
+
+
+                    <a
+                        href="img/proyectos/proyecto06.jpg"
+                        class="galeria-foto"
+                        aria-label="Abrir fotografía 6"
+                    >
+
+                        <img
+                            src="img/proyectos/proyecto06.jpg"
+                            alt="Práctica de PLC y HMI en IFAE"
+                        >
+
+                        <span class="galeria-foto-overlay">
+
+                            <i class="fa-solid fa-magnifying-glass-plus"></i>
+
+                        </span>
+
+                    </a>
+
+
+                    <a
+                        href="img/proyectos/proyecto07.jpg"
+                        class="galeria-foto galeria-foto-doble"
+                        aria-label="Abrir fotografía 7"
+                    >
+
+                        <img
+                            src="img/proyectos/proyecto07.jpg"
+                            alt="Instalaciones y equipos de IFAE"
+                        >
+
+                        <span class="galeria-foto-overlay">
+
+                            <i class="fa-solid fa-magnifying-glass-plus"></i>
+
+                        </span>
+
+                    </a>
+
+
+                    <a
+                        href="img/proyectos/proyecto08.jpg"
+                        class="galeria-foto"
+                        aria-label="Abrir fotografía 8"
+                    >
+
+                        <img
+                            src="img/proyectos/proyecto08.jpg"
+                            alt="Curso de electricidad industrial en IFAE"
+                        >
+
+                        <span class="galeria-foto-overlay">
+
+                            <i class="fa-solid fa-magnifying-glass-plus"></i>
+
+                        </span>
+
+                    </a>
+
+
+                    <!--
+                        FOTOS 9 Y 10 DESACTIVADAS: los archivos aun no existen.
+                        Para activarlas: guarda img/proyectos/proyecto09.jpg y
+                        proyecto10.jpg y quita este comentario (y su cierre abajo).
+
+                    <a
+                        href="img/proyectos/proyecto09.jpg"
+                        class="galeria-foto"
+                        aria-label="Abrir fotografía 9"
+                    >
+
+                        <img
+                            src="img/proyectos/proyecto09.jpg"  
+                            alt="Actividad técnica en IFAE"
+                        >
+
+                        <span class="galeria-foto-overlay">
+
+                            <i class="fa-solid fa-magnifying-glass-plus"></i>
+
+                        </span>
+
+                    </a>
+
+
+                    <a
+                        href="img/proyectos/proyecto10.jpg"
+                        class="galeria-foto galeria-foto-doble"
+                        aria-label="Abrir fotografía 10"
+                    >
+
+                        <img
+                            src="img/proyectos/proyecto10.jpg"
+                            alt="Proyecto técnico desarrollado en IFAE"
+                        >
+
+                        <span class="galeria-foto-overlay">
+
+                            <i class="fa-solid fa-magnifying-glass-plus"></i>
+
+                        </span>
+
+                    </a>
+
+                    FIN DE FOTOS 9 Y 10 DESACTIVADAS -->
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ==============================================
+             VIDEOS (sin audio)
+        =============================================== -->
+
+        <section
+            class="galeria-videos"
+            id="videos"
+        >
+
+            <div class="contenedor">
+
+                <div class="galeria-completa-encabezado">
+
+                    <div>
+
+                        <span>
+                            Formación en video
+                        </span>
+
+                        <h2>
+                            Videos de prácticas
+                        </h2>
+
+                    </div>
+
+                    <p>
+                        Fragmentos de prácticas y proyectos realizados
+                        por nuestros estudiantes en el laboratorio de IFAE.
+                    </p>
+
+                </div>
+
+
+                <div class="videos-grid">
+
+                    <figure class="video-tarjeta">
+
+                        <video
+                            controls
+                            muted
+                            loop
+                            playsinline
+                            preload="none"
+                            poster="videos/ifae-practicas-control.jpg"
+                        >
+                            <source
+                                src="videos/ifae-practicas-control.mp4"
+                                type="video/mp4"
+                            >
+                        </video>
+
+                        <figcaption>
+                            <strong>Prácticas de control eléctrico</strong>
+                            <span>Armado y prueba de circuitos de control con equipo de protección.</span>
+                        </figcaption>
+
+                    </figure>
+
+
+                    <figure class="video-tarjeta">
+
+                        <video
+                            controls
+                            muted
+                            loop
+                            playsinline
+                            preload="none"
+                            poster="videos/ifae-robotica.jpg"
+                        >
+                            <source
+                                src="videos/ifae-robotica.mp4"
+                                type="video/mp4"
+                            >
+                        </video>
+
+                        <figcaption>
+                            <strong>Robótica para niños y adolescentes</strong>
+                            <span>Circuitos, prototipos y robots desarrollados en clase.</span>
+                        </figcaption>
+
+                    </figure>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ==============================================
+             CTA
+        =============================================== -->
+
+        <section class="cta-galeria">
+
+            <div class="contenedor cta-galeria-contenido">
+
+                <div>
+
+                    <span>
+                        Aprende haciendo
+                    </span>
+
+                    <h2>
+                        Conoce nuestros programas de formación práctica
+                    </h2>
+
+                    <p>
+                        Explora la oferta académica o solicita información
+                        sobre próximos cursos y actividades.
+                    </p>
+
+                </div>
+
+
+                <div class="cta-galeria-botones">
+
+                    <a
+                        href="cursos.html"
+                        class="cta-galeria-principal"
+                    >
+
+                        Ver cursos
+
+                        <i class="fa-solid fa-arrow-right"></i>
+
+                    </a>
+
+                    <a
+                        href="contacto.html"
+                        class="cta-galeria-secundario"
+                    >
+                        Contactar
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- ==================================================
+         FOOTER
+    =================================================== -->
+
+    <footer class="footer">
+
+        <div class="footer-linea"></div>
+
+        <div class="contenedor footer-grid">
+
+            <div class="footer-columna footer-marca">
+
+                <a
+                    href="index.html"
+                    class="footer-logo"
+                    aria-label="Ir al inicio"
+                >
+
+                    <img
+                        src="img/logos/logo_ifae_una_tinta_negativo.png"
+                        alt="Logo IFAE"
+                    >
+
+                </a>
+
+                <p class="footer-eslogan">
+                    Formando el talento que impulsa la industria.
+                </p>
+
+                <p class="footer-descripcion">
+                    Capacitación especializada en automatización industrial,
+                    electricidad y tecnologías aplicadas.
+                </p>
+
+            </div>
+
+
+            <div class="footer-columna">
+
+                <h2>
+                    Navegación
+                </h2>
+
+                <ul class="footer-enlaces">
+
+                    <li>
+                        <a href="index.html">
+                            Inicio
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="nosotros.html">
+                            Nosotros
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="cursos.html">
+                            Oferta Académica
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="certificaciones.html">
+                            Certificaciones
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="galeria.html">
+                            Galería
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="contacto.html">
+                            Contacto
+                        </a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+
+            <div class="footer-columna">
+
+                <h2>
+                    Áreas de formación
+                </h2>
+
+                <ul class="footer-enlaces">
+
+                    <li>
+                        <a href="cursos.html#automatizacion">
+                            Automatización
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="cursos.html#electricidad">
+                            Electricidad
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="cursos.html#plc-hmi">
+                            PLC y HMI
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="cursos.html#control-motores">
+                            Control de motores
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="cursos.html#diseno-electrico">
+                            Diseño eléctrico
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="cursos.html#robotica">
+                            Robótica
+                        </a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+
+            <div class="footer-columna">
+
+                <h2>
+                    Contacto
+                </h2>
+
+                <ul class="footer-contacto">
+
+                    <li>
+
+                        <i class="fa-solid fa-phone"></i>
+
+                        <a href="tel:+527228055298">
+                            722 805 5298
+                        </a>
+
+                    </li>
+
+                    <li>
+
+                        <i class="fa-solid fa-envelope"></i>
+
+                        <a href="mailto:Atencionaclientes@institutoifae.com">
+                            Atencionaclientes@institutoifae.com
+                        </a>
+
+                    </li>
+
+                    <li>
+
+                        <i class="fa-solid fa-location-dot"></i>
+
+                        <span>
+                            Calle Nevado de Toluca Mz. 6 Lt. 51, Casa 44C, Colinas del Sol, C.P. 50903, Almoloya de Juárez, Edo. de México
+                        </span>
+
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-inferior">
+
+            <div class="contenedor footer-inferior-contenido">
+
+                <p>
+                    © 2026 IFAE. Todos los derechos reservados. · <a href="aviso-privacidad.html">Aviso de privacidad</a>
+                </p>
+
+                <p>
+                    Comprometidos con la formación técnica y la innovación industrial.
+                </p>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+</body>
+
+</html>

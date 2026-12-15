@@ -1,0 +1,979 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="description"
+        content="Contacta a IFAE para solicitar información sobre cursos, certificaciones y programas de formación técnica."
+    >
+
+    <title>Contacto | IFAE</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link
+        rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin
+    >
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet"
+    >
+
+    <!-- Font Awesome -->
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    >
+
+    <!-- CSS base -->
+    <link rel="stylesheet" href="css/base/variables.css">
+    <link rel="stylesheet" href="css/base/estilos.css">
+    <link rel="stylesheet" href="css/base/utilidades.css">
+
+    <!-- Componentes -->
+    <link rel="stylesheet" href="css/componentes/header.css">
+    <link rel="stylesheet" href="css/componentes/footer.css">
+    <link rel="stylesheet" href="css/componentes/pagina-contacto.css">
+
+    <!-- Responsive -->
+    <link rel="stylesheet" href="css/responsive.css">
+
+    <!-- JavaScript -->
+    <script src="js/menu.js" defer></script>
+    <script src="js/formulario.js" defer></script>
+</head>
+
+<body>
+
+    <!-- ==================================================
+         BARRA SUPERIOR
+    =================================================== -->
+
+    <div class="barra-superior">
+
+        <div class="contenedor barra-superior-contenido">
+
+            <p class="barra-mensaje">
+                Formación práctica para la industria actual
+            </p>
+
+            <div class="barra-contacto">
+
+                <a href="tel:+527228055298">
+                    <i class="fa-solid fa-phone"></i>
+                    722 805 5298
+                </a>
+
+                <a href="mailto:Atencionaclientes@institutoifae.com">
+                    <i class="fa-solid fa-envelope"></i>
+                    Atencionaclientes@institutoifae.com
+                </a>
+
+                <span>
+                    <i class="fa-solid fa-location-dot"></i>
+                   Colinas del Sol, Almoloya de Juárez, Edo. de México
+                </span>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- ==================================================
+         HEADER
+    =================================================== -->
+
+    <header class="header" id="header">
+
+        <div class="contenedor header-contenedor">
+
+            <a
+                href="index.html"
+                class="logo"
+                aria-label="Ir al inicio"
+            >
+
+                <img
+                    src="img/logos/logo_ifae_una_tinta_azul.png"
+                    alt="IFAE - Instituto de Formación en Automatización y Electricidad"
+                >
+
+            </a>
+
+
+            <button
+                class="boton-menu"
+                id="boton-menu"
+                type="button"
+                aria-label="Abrir menú de navegación"
+                aria-expanded="false"
+                aria-controls="menu-principal"
+            >
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+
+            <nav
+                class="menu"
+                id="menu-principal"
+                aria-label="Navegación principal"
+            >
+
+                <ul>
+
+                    <li>
+                        <a href="index.html">
+                            Inicio
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="nosotros.html">
+                            Nosotros
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="cursos.html">
+                            Oferta Académica
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="certificaciones.html">
+                            Certificaciones
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="galeria.html">
+                            Galería
+                        </a>
+                    </li>
+
+                    <li>
+                        <a
+                            href="contacto.html"
+                            class="activo"
+                        >
+                            Contacto
+                        </a>
+                    </li>
+
+                </ul>
+
+            </nav>
+
+
+            <a
+                href="#formulario-contacto"
+                class="boton-solicitar"
+            >
+                Solicitar información
+            </a>
+
+        </div>
+
+    </header>
+
+
+    <!-- ==================================================
+         CONTENIDO PRINCIPAL
+    =================================================== -->
+
+    <main>
+
+        <!-- ==============================================
+             PORTADA
+        =============================================== -->
+
+        <section class="portada-contacto">
+
+            <div
+                class="portada-contacto-patron"
+                aria-hidden="true"
+            ></div>
+
+            <div class="contenedor portada-contacto-contenido">
+
+                <span class="portada-contacto-etiqueta">
+                    Estamos para orientarte
+                </span>
+
+                <h1>
+                    Hablemos de tu
+                    <span>formación profesional</span>
+                </h1>
+
+                <p>
+                    Solicita información sobre cursos, certificaciones,
+                    fechas, modalidades y procesos de inscripción.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- ==============================================
+             INFORMACIÓN Y FORMULARIO
+        =============================================== -->
+
+        <section class="seccion-contacto">
+
+            <div class="contenedor contacto-grid">
+
+                <!-- INFORMACIÓN -->
+
+                <div class="contacto-informacion">
+
+                    <span class="etiqueta-seccion">
+                        Contacta con IFAE
+                    </span>
+
+                    <h2>
+                        Encuentra el programa adecuado para ti
+                    </h2>
+
+                    <p class="contacto-introduccion">
+                        Cuéntanos qué curso o certificación te interesa.
+                        Nuestro equipo podrá orientarte sobre disponibilidad,
+                        requisitos y próximas fechas.
+                    </p>
+
+
+                    <div class="contacto-datos">
+
+                        <article class="contacto-dato">
+
+                            <div class="contacto-dato-icono">
+                                <i class="fa-solid fa-phone"></i>
+                            </div>
+
+                            <div>
+
+                                <span>
+                                    Teléfono
+                                </span>
+
+                                <a href="tel:+527228055298">
+                                    722 805 5298
+                                </a>
+
+                                <small>
+                                    Lunes a sabados
+                                </small>
+
+                            </div>
+
+                        </article>
+
+
+                        <article class="contacto-dato">
+
+                            <div class="contacto-dato-icono">
+                                <i class="fa-brands fa-whatsapp"></i>
+                            </div>
+
+                            <div>
+
+                                <span>
+                                    WhatsApp
+                                </span>
+
+                                <a
+                                    href="https://wa.me/527256909718"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                >
+                                    Enviar mensaje
+                                </a>
+
+                                <small>
+                                    Atención rápida
+                                </small>
+
+                            </div>
+
+                        </article>
+
+
+                        <article class="contacto-dato">
+
+                            <div class="contacto-dato-icono">
+                                <i class="fa-solid fa-envelope"></i>
+                            </div>
+
+                            <div>
+
+                                <span>
+                                    Correo electrónico
+                                </span>
+
+                                <a href="mailto:Atencionaclientes@institutoifae.com">
+                                    Atencionaclientes@institutoifae.com 
+                                </a>
+
+                                <small>
+                                    Información académica
+                                </small>
+
+                            </div>
+
+                        </article>
+
+
+                        <article class="contacto-dato">
+
+                            <div class="contacto-dato-icono">
+                                <i class="fa-solid fa-location-dot"></i>
+                            </div>
+
+                            <div>
+
+                                <span>
+                                    Ubicación
+                                </span>
+
+                                <p>
+                                    Calle Nevado de Toluca Mz. 6 Lt. 51, Casa 44C, Colinas del Sol, C.P. 50903, Almoloya de Juárez, Edo. de México
+                                </p>
+
+                                <small>
+                                    Consulta disponibilidad de atención
+                                </small>
+
+                            </div>
+
+                        </article>
+
+                    </div>
+
+
+                    <div class="contacto-redes">
+
+                        <span>
+                            Síguenos
+                        </span>
+
+                        <div>
+
+                            <a
+                                href="https://www.facebook.com/61589570552327"
+                                target="_blank"
+                                rel="noopener"
+                                aria-label="Facebook de IFAE"
+                                title="Facebook"
+                            >
+                                <i class="fa-brands fa-facebook-f"></i>
+                            </a>
+
+                            <!-- Instagram y LinkedIn: agregar aqui cuando haya enlaces oficiales -->
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- FORMULARIO -->
+
+                <div
+                    class="contacto-formulario-contenedor"
+                    id="formulario-contacto"
+                >
+
+                    <div class="contacto-formulario-encabezado">
+
+                        <span>
+                            Solicitud de información
+                        </span>
+
+                        <h2>
+                            Envíanos tus datos
+                        </h2>
+
+                        <p>
+                            Completa el formulario y nos pondremos en contacto
+                            contigo.
+                        </p>
+
+                    </div>
+
+
+                    <!--
+                        Formulario conectado a Web3Forms: las solicitudes llegan a
+                        Atencionaclientes@institutoifae.com. Para cambiar el correo
+                        destino, crea otra clave en web3forms.com y cambia access_key.
+                        El envio sin recargar la pagina lo hace js/formulario.js.
+                    -->
+                    <form
+                        class="formulario-contacto"
+                        id="form-solicitud"
+                        action="https://api.web3forms.com/submit"
+                        method="post"
+                    >
+
+                        <input type="hidden" name="access_key" value="f4f84f88-9997-4708-9403-d28d1e98ffb9">
+                        <input type="hidden" name="subject" value="Nueva solicitud desde el sitio web IFAE">
+                        <input type="hidden" name="from_name" value="Sitio web IFAE">
+
+                        <!-- Trampa anti-bots: las personas no la ven; si se marca, el envio se descarta -->
+                        <input
+                            type="checkbox"
+                            name="botcheck"
+                            class="campo-trampa"
+                            tabindex="-1"
+                            autocomplete="off"
+                            aria-hidden="true"
+                        >
+
+                        <div class="formulario-fila">
+
+                            <div class="campo-formulario">
+
+                                <label for="nombre">
+                                    Nombre completo
+                                </label>
+
+                                <input
+                                    type="text"
+                                    id="nombre"
+                                    name="nombre"
+                                    placeholder="Escribe tu nombre"
+                                    autocomplete="name"
+                                    required
+                                >
+
+                            </div>
+
+
+                            <div class="campo-formulario">
+
+                                <label for="telefono">
+                                    Teléfono
+                                </label>
+
+                                <input
+                                    type="tel"
+                                    id="telefono"
+                                    name="telefono"
+                                    placeholder="Ejemplo: 722 123 4567"
+                                    autocomplete="tel"
+                                    required
+                                >
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="formulario-fila">
+
+                            <div class="campo-formulario">
+
+                                <label for="correo">
+                                    Correo electrónico
+                                </label>
+
+                                <input
+                                    type="email"
+                                    id="correo"
+                                    name="correo"
+                                    placeholder="correo@ejemplo.com"
+                                    autocomplete="email"
+                                    required
+                                >
+
+                            </div>
+
+
+                            <div class="campo-formulario">
+
+                                <label for="interes">
+                                    Me interesa
+                                </label>
+
+                                <select
+                                    id="interes"
+                                    name="interes"
+                                    required
+                                >
+
+                                    <option value="">
+                                        Selecciona una opción
+                                    </option>
+
+                                    <option value="curso">
+                                        Un curso
+                                    </option>
+
+                                    <option value="certificacion">
+                                        Una certificación
+                                    </option>
+
+                                    <option value="capacitacion-empresarial">
+                                        Capacitación empresarial
+                                    </option>
+
+                                    <option value="informacion-general">
+                                        Información general
+                                    </option>
+
+                                </select>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="campo-formulario">
+
+                            <label for="programa">
+                                Curso o certificación
+                            </label>
+
+                            <input
+                                type="text"
+                                id="programa"
+                                name="programa"
+                                placeholder="Escribe el nombre del programa"
+                            >
+
+                        </div>
+
+
+                        <div class="campo-formulario">
+
+                            <label for="mensaje">
+                                Mensaje
+                            </label>
+
+                            <textarea
+                                id="mensaje"
+                                name="mensaje"
+                                rows="6"
+                                placeholder="Cuéntanos qué información necesitas"
+                                required
+                            ></textarea>
+
+                        </div>
+
+
+                        <label class="campo-privacidad">
+
+                            <input
+                                type="checkbox"
+                                name="privacidad"
+                                required
+                            >
+
+                            <span>
+                                Acepto que mis datos sean utilizados para
+                                responder esta solicitud, conforme al
+                                <a href="aviso-privacidad.html" target="_blank">Aviso de privacidad</a>.
+                            </span>
+
+                        </label>
+
+
+                        <button
+                            type="submit"
+                            class="boton-enviar-formulario"
+                        >
+
+                            Enviar solicitud
+
+                            <i class="fa-solid fa-paper-plane"></i>
+
+                        </button>
+
+
+                        <!-- Aqui aparece el mensaje de "enviando", exito o error -->
+                        <p
+                            class="formulario-estado"
+                            role="status"
+                            aria-live="polite"
+                        ></p>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ==============================================
+             FORMAS DE ATENCIÓN
+        =============================================== -->
+
+        <section class="canales-contacto">
+
+            <div class="contenedor">
+
+                <div class="canales-contacto-encabezado texto-centro">
+
+                    <span class="etiqueta-seccion">
+                        Elige cómo comunicarte
+                    </span>
+
+                    <h2>
+                        Canales de atención
+                    </h2>
+
+                    <p>
+                        Utiliza el medio que te resulte más conveniente para
+                        solicitar información.
+                    </p>
+
+                </div>
+
+
+                <div class="canales-contacto-grid">
+
+                    <article class="canal-contacto">
+
+                        <i class="fa-brands fa-whatsapp"></i>
+
+                        <h3>
+                            WhatsApp
+                        </h3>
+
+                        <p>
+                            Ideal para preguntas rápidas sobre cursos,
+                            horarios y disponibilidad.
+                        </p>
+
+                        <a
+                            href="https://wa.me/527256909718"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            Enviar mensaje
+
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+
+                    </article>
+
+
+                    <article class="canal-contacto">
+
+                        <i class="fa-solid fa-envelope"></i>
+
+                        <h3>
+                            Correo electrónico
+                        </h3>
+
+                        <p>
+                            Envía solicitudes detalladas o información
+                            relacionada con empresas.
+                        </p>
+
+                        <a href="mailto:Atencionaclientes@institutoifae.com">
+                            Escribir correo
+
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+
+                    </article>
+
+
+                    <article class="canal-contacto">
+
+                        <i class="fa-solid fa-phone-volume"></i>
+
+                        <h3>
+                            Atención telefónica
+                        </h3>
+
+                        <p>
+                            Comunícate directamente para recibir orientación
+                            personalizada.
+                        </p>
+
+                        <a href="tel:+527228055298">
+                            Llamar ahora
+
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ==============================================
+             UBICACIÓN
+        =============================================== -->
+
+        <section class="ubicacion-contacto">
+
+            <div class="contenedor ubicacion-contacto-grid">
+
+                <div class="ubicacion-contacto-contenido">
+
+                    <span class="ubicacion-contacto-etiqueta">
+                        Nuestra ubicación
+                    </span>
+
+                    <h2>
+                        Visita las instalaciones de IFAE
+                    </h2>
+
+                    <p>
+                        Te esperamos en nuestras instalaciones en
+                        Almoloya de Juárez. Consulta la ruta desde tu
+                        ubicación con Google Maps.
+                    </p>
+
+                    <div class="ubicacion-contacto-direccion">
+
+                        <i class="fa-solid fa-location-dot"></i>
+
+                        <div>
+
+                            <strong>
+                                Calle Nevado de Toluca Mz. 6 Lt. 51, Casa 44C
+                            </strong>
+
+                            <span>
+                                Colinas del Sol, C.P. 50903, Almoloya de Juárez, Edo. de México
+                            </span>
+
+                        </div>
+
+                    </div>
+
+                    <!-- Abre la ruta en Google Maps (por coordenadas, sin depender del nombre del negocio) -->
+                    <a
+                        href="https://www.google.com/maps/dir/?api=1&amp;destination=19.36937,-99.74295"
+                        class="boton-como-llegar"
+                        target="_blank"
+                        rel="noopener"
+                    >
+                        <i class="fa-solid fa-route"></i>
+                        Cómo llegar
+                    </a>
+
+                </div>
+
+
+                <!--
+                    Mapa por coordenadas: muestra solo el punto, sin el nombre
+                    del negocio que aparece en Google Maps. Para moverlo,
+                    cambia 19.36937,-99.74295 en src y en el boton "Como llegar".
+                -->
+                <div class="mapa-contacto">
+
+                    <iframe
+                        src="https://www.google.com/maps?q=19.36937,-99.74295&amp;z=17&amp;output=embed"
+                        title="Ubicación de IFAE en Google Maps"
+                        loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"
+                        allowfullscreen
+                    ></iframe>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- ==================================================
+         FOOTER
+    =================================================== -->
+
+    <footer class="footer">
+
+        <div class="footer-linea"></div>
+
+        <div class="contenedor footer-grid">
+
+            <div class="footer-columna footer-marca">
+
+                <a
+                    href="index.html"
+                    class="footer-logo"
+                    aria-label="Ir al inicio"
+                >
+
+                    <img
+                        src="img/logos/logo_ifae_una_tinta_negativo.png"
+                        alt="Logo IFAE"
+                    >
+
+                </a>
+
+                <p class="footer-eslogan">
+                    Formando el talento que impulsa la industria.
+                </p>
+
+                <p class="footer-descripcion">
+                    Capacitación especializada en automatización industrial,
+                    electricidad y tecnologías aplicadas.
+                </p>
+
+            </div>
+
+
+            <div class="footer-columna">
+
+                <h2>
+                    Navegación
+                </h2>
+
+                <ul class="footer-enlaces">
+
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="nosotros.html">Nosotros</a></li>
+                    <li><a href="cursos.html">Oferta Académica</a></li>
+                    <li><a href="certificaciones.html">Certificaciones</a></li>
+                    <li><a href="galeria.html">Galería</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+
+                </ul>
+
+            </div>
+
+
+            <div class="footer-columna">
+
+                <h2>
+                    Áreas de formación
+                </h2>
+
+                <ul class="footer-enlaces">
+
+                    <li>
+                        <a href="cursos.html#automatizacion">
+                            Automatización
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="cursos.html#electricidad">
+                            Electricidad
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="cursos.html#plc-hmi">
+                            PLC y HMI
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="cursos.html#control-motores">
+                            Control de motores
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="cursos.html#diseno-electrico">
+                            Diseño eléctrico
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="cursos.html#robotica">
+                            Robótica
+                        </a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+
+            <div class="footer-columna">
+
+                <h2>
+                    Contacto
+                </h2>
+
+                <ul class="footer-contacto">
+
+                    <li>
+
+                        <i class="fa-solid fa-phone"></i>
+
+                        <a href="tel:+527228055298">
+                            722 805 5298
+                        </a>
+
+                    </li>
+
+                    <li>
+
+                        <i class="fa-solid fa-envelope"></i>
+
+                        <a href="mailto:Atencionaclientes@institutoifae.com">
+                            Atencionaclientes@institutoifae.com
+                        </a>
+
+                    </li>
+
+                    <li>
+
+                        <i class="fa-solid fa-location-dot"></i>
+
+                        <span>
+                            Calle Nevado de Toluca Mz. 6 Lt. 51, Casa 44C, Colinas del Sol, C.P. 50903, Almoloya de Juárez, Edo. de México
+                        </span>
+
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-inferior">
+
+            <div class="contenedor footer-inferior-contenido">
+
+                <p>
+                    © 2026 IFAE. Todos los derechos reservados. · <a href="aviso-privacidad.html">Aviso de privacidad</a>
+                </p>
+
+                <p>
+                    Comprometidos con la formación técnica y la innovación industrial.
+                </p>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+</body>
+
+</html>

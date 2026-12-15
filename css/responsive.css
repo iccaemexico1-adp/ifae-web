@@ -1,0 +1,981 @@
+/* ==========================================================
+   IFAE - RESPONSIVE
+   Archivo: responsive.css
+========================================================== */
+
+
+/* ==========================================================
+   LAPTOPS PEQUEÑAS
+========================================================== */
+
+@media (max-width: 1200px) {
+
+    .logo {
+        width: 215px;
+    }
+
+    .header-contenedor {
+        gap: 22px;
+    }
+
+    .menu ul {
+        gap: 20px;
+    }
+
+    .menu a {
+        font-size: 0.82rem;
+    }
+
+    .boton-solicitar {
+        padding: 0 18px;
+
+        font-size: 0.8rem;
+    }
+
+    .hero-contenedor {
+        gap: 35px;
+    }
+
+    .area-item {
+        padding: 13px 18px;
+    }
+
+}
+
+
+/* ==========================================================
+   TABLETS Y MENÚ MÓVIL
+========================================================== */
+
+@media (max-width: 1024px) {
+
+    .barra-superior-contenido {
+        justify-content: center;
+    }
+
+    .barra-mensaje {
+        display: none;
+    }
+
+    .barra-contacto {
+        justify-content: center;
+
+        gap: 20px;
+    }
+
+    .header {
+        height: 78px;
+    }
+
+    .logo {
+        width: 205px;
+    }
+
+    .boton-menu {
+        display: block;
+
+        margin-left: auto;
+    }
+
+    .boton-solicitar {
+        display: none;
+    }
+
+    .menu {
+        position: absolute;
+        top: 100%;
+        left: 0;
+
+        width: 100%;
+
+        max-height: 0;
+
+        overflow: hidden;
+
+        background: var(--color-blanco);
+
+        box-shadow: var(--sombra-md);
+
+        opacity: 0;
+        visibility: hidden;
+
+        transition:
+            max-height var(--transicion-normal),
+            opacity var(--transicion-normal),
+            visibility var(--transicion-normal);
+    }
+
+    .menu.abierto {
+        max-height: 520px;
+
+        opacity: 1;
+        visibility: visible;
+    }
+
+    .menu ul {
+        width: 90%;
+
+        margin: auto;
+        padding: 20px 0 28px;
+
+        flex-direction: column;
+        align-items: stretch;
+
+        gap: 0;
+    }
+
+    .menu li {
+        width: 100%;
+    }
+
+    .menu a {
+        width: 100%;
+
+        min-height: 52px;
+
+        padding: 0 10px;
+
+        border-bottom: 1px solid var(--color-borde);
+
+        font-size: 0.95rem;
+    }
+
+    .menu a::after {
+        left: 10px;
+        bottom: 0;
+
+        transform: none;
+    }
+
+    .menu a:hover::after,
+    .menu a.activo::after {
+        width: 42px;
+    }
+
+    .hero {
+        background: var(--color-blanco);
+    }
+
+    .hero-contenedor {
+        min-height: auto;
+
+        grid-template-columns: 1fr;
+
+        gap: 0;
+    }
+
+    .hero-contenido {
+        padding: 75px 0 65px;
+    }
+
+    .hero-imagen {
+        min-height: 500px;
+    }
+
+    .hero-imagen-placeholder,
+    .hero-imagen img {
+        clip-path: none;
+    }
+
+    .areas-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .area-item:nth-child(2) {
+        border-right: none;
+    }
+
+    .area-item:nth-child(-n+2) {
+        border-bottom: 1px solid var(--color-borde);
+    }
+
+}
+
+
+/* ==========================================================
+   CELULARES
+========================================================== */
+
+@media (max-width: 700px) {
+
+    .barra-superior {
+        display: none;
+    }
+
+    .contenedor {
+        width: 88%;
+    }
+
+    .header {
+        height: 72px;
+    }
+
+    .logo {
+        width: 180px;
+    }
+
+    .hero-contenido {
+        padding: 60px 0 55px;
+    }
+
+    .hero-etiqueta {
+        font-size: 0.65rem;
+    }
+
+    .hero-titulo {
+        font-size: clamp(2.35rem, 11vw, 3.35rem);
+    }
+
+    .hero-descripcion {
+        font-size: 0.95rem;
+    }
+
+    .hero-botones {
+        align-items: stretch;
+
+        flex-direction: column;
+    }
+
+    .hero-boton {
+        width: 100%;
+    }
+
+    .hero-imagen {
+        min-height: 390px;
+    }
+
+    .areas-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .area-item {
+        padding: 22px 0;
+    }
+
+    .area-item:not(:last-child),
+    .area-item:nth-child(2) {
+        border-right: none;
+        border-bottom: 1px solid var(--color-borde);
+    }
+
+    .area-icono {
+        width: 56px;
+        height: 56px;
+    }
+
+}
+
+
+/* ==========================================================
+   CELULARES PEQUEÑOS
+========================================================== */
+
+@media (max-width: 420px) {
+
+    .logo {
+        width: 160px;
+    }
+
+    .boton-menu {
+        width: 40px;
+        height: 40px;
+    }
+
+    .hero-titulo {
+        font-size: 2.25rem;
+    }
+
+    .hero-imagen {
+        min-height: 330px;
+    }
+
+}
+
+/* ==========================================================
+   QUIÉNES SOMOS
+========================================================== */
+
+@media (max-width: 1024px) {
+
+    .nosotros-grid {
+        grid-template-columns: 1fr;
+
+        gap: 60px;
+    }
+
+    .nosotros-contenido {
+        max-width: none;
+    }
+
+    .nosotros-imagen {
+        min-height: 480px;
+    }
+
+    .nosotros-sello {
+        left: 25px;
+    }
+
+}
+
+
+@media (max-width: 700px) {
+
+    .nosotros-inicio {
+        padding: 75px 0;
+    }
+
+    .nosotros-destacados {
+        grid-template-columns: 1fr;
+    }
+
+    .nosotros-imagen,
+    .nosotros-placeholder,
+    .nosotros-imagen > img {
+        min-height: 390px;
+    }
+
+    .nosotros-sello {
+        left: 15px;
+        bottom: 20px;
+
+        width: calc(100% - 30px);
+        min-height: 85px;
+    }
+
+}
+
+/* ==========================================================
+   ÁREAS DE ESPECIALIZACIÓN
+========================================================== */
+
+@media (max-width: 1024px) {
+
+    .especialidades-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+@media (max-width: 700px) {
+
+    .especialidades {
+        padding: 78px 0;
+    }
+
+    .encabezado-seccion {
+        margin-bottom: 45px;
+    }
+
+    .especialidades-grid {
+        grid-template-columns: 1fr;
+
+        gap: 22px;
+    }
+
+    .tarjeta-especialidad {
+        min-height: 350px;
+
+        padding: 37px 28px 29px;
+    }
+
+    .especialidades-accion {
+        margin-top: 40px;
+    }
+
+    .boton-oferta-completa {
+        width: 100%;
+
+        padding: 0 20px;
+    }
+
+}
+
+/* ==========================================================
+   CERTIFICACIONES (INICIO)
+========================================================== */
+
+@media (max-width: 1024px) {
+
+    .certificaciones-encabezado {
+        align-items: flex-start;
+
+        flex-direction: column;
+
+        gap: 28px;
+    }
+
+    .certificaciones-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    .certificaciones-inicio {
+        padding: 75px 0;
+    }
+
+    .certificaciones-encabezado {
+        margin-bottom: 40px;
+    }
+
+    .boton-ver-certificaciones {
+        width: 100%;
+
+        justify-content: center;
+    }
+
+    .certificaciones-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .certificaciones-mensaje {
+        grid-template-columns: 1fr;
+
+        text-align: center;
+    }
+
+    .certificaciones-mensaje-icono {
+        margin: 0 auto;
+    }
+
+}
+
+/* ==========================================================
+   PÁGINA DE CURSOS
+========================================================== */
+
+@media (max-width: 1024px) {
+
+    .navegacion-categorias {
+        top: 78px;
+    }
+
+    .cursos-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .cursos-grid.curso-unico {
+        grid-template-columns: 1fr;
+    }
+
+    .cta-cursos-contenido {
+        align-items: flex-start;
+
+        flex-direction: column;
+    }
+
+}
+
+
+@media (max-width: 700px) {
+
+    .portada-cursos {
+        padding: 75px 0;
+    }
+
+    .portada-cursos-botones {
+        align-items: stretch;
+
+        flex-direction: column;
+    }
+
+    .boton-portada {
+        width: 100%;
+    }
+
+    .navegacion-categorias {
+        top: 72px;
+    }
+
+    .categorias-contenedor {
+        width: 100%;
+    }
+
+    .categorias-contenedor a {
+        min-height: 58px;
+
+        padding: 0 17px;
+
+        font-size: 0.75rem;
+    }
+
+    .categoria-cursos {
+        scroll-margin-top: 130px;
+
+        padding: 75px 0;
+    }
+
+    .categoria-encabezado {
+        align-items: flex-start;
+
+        flex-direction: column;
+
+        margin-bottom: 40px;
+    }
+
+    .categoria-icono {
+        width: 72px;
+        height: 72px;
+
+        font-size: 1.7rem;
+    }
+
+    .tarjeta-curso {
+        min-height: auto;
+
+        padding: 32px 27px;
+    }
+
+    .curso-numero {
+        font-size: 2rem;
+    }
+
+    .boton-curso {
+        width: 100%;
+    }
+
+    .cta-cursos {
+        padding: 70px 0;
+    }
+
+    .cta-cursos-boton {
+        width: 100%;
+    }
+
+}
+
+/* ==========================================================
+   GALERÍA DE PROYECTOS
+========================================================== */
+
+@media (max-width: 900px) {
+
+    .galeria-mosaico {
+        grid-template-columns: repeat(2, 1fr);
+        grid-auto-rows: 230px;
+    }
+
+    .galeria-item-grande {
+        grid-column: span 2;
+        grid-row: span 2;
+    }
+
+    .galeria-item-ancho {
+        grid-column: span 2;
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    .galeria-inicio {
+        padding: 78px 0;
+    }
+
+    .galeria-encabezado {
+        margin-bottom: 42px;
+    }
+
+    .galeria-mosaico {
+        grid-template-columns: 1fr;
+        grid-auto-rows: 250px;
+
+        gap: 10px;
+    }
+
+    .galeria-item-grande,
+    .galeria-item-ancho {
+        grid-column: span 1;
+        grid-row: span 1;
+    }
+
+    .galeria-overlay {
+        opacity: 1;
+
+        background: rgba(0, 40, 100, 0.08);
+    }
+
+    .galeria-overlay i {
+        width: 52px;
+        height: 52px;
+
+        opacity: 0.85;
+
+        transform: none;
+    }
+
+    .boton-galeria-completa {
+        width: 100%;
+
+        padding: 0 18px;
+    }
+
+}
+
+/* ==========================================================
+   CTA DEL INICIO
+========================================================== */
+
+@media (max-width: 900px) {
+
+    .cta-inicio-contenido {
+        align-items: flex-start;
+
+        flex-direction: column;
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    .cta-inicio {
+        padding: 75px 0;
+    }
+
+    .cta-inicio-boton {
+        width: 100%;
+    }
+
+}
+
+/* ==========================================================
+   FOOTER
+========================================================== */
+
+@media (max-width: 1050px) {
+
+    .footer-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+@media (max-width: 650px) {
+
+    .footer-grid {
+        grid-template-columns: 1fr;
+
+        gap: 45px;
+
+        padding-top: 65px;
+        padding-bottom: 55px;
+    }
+
+    .footer-logo {
+        width: 250px;
+    }
+
+    .footer-inferior-contenido {
+        justify-content: center;
+
+        min-height: 100px;
+
+        padding: 20px 0;
+
+        flex-direction: column;
+
+        gap: 8px;
+
+        text-align: center;
+    }
+
+    .footer-inferior p:last-child {
+        text-align: center;
+    }
+
+}
+
+/* ==========================================================
+   PÁGINA NOSOTROS
+========================================================== */
+
+@media (max-width: 1050px) {
+
+    .presentacion-nosotros-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .mision-vision-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .valores-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .objetivos-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .cta-nosotros-contenido {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+}
+
+
+@media (max-width: 700px) {
+
+    .portada-nosotros {
+        padding: 75px 0;
+    }
+
+    .presentacion-nosotros,
+    .mision-vision,
+    .valores-nosotros,
+    .objetivos-nosotros {
+        padding: 75px 0;
+    }
+
+    .presentacion-datos {
+        grid-template-columns: 1fr;
+    }
+
+    .presentacion-nosotros-imagen,
+    .presentacion-placeholder,
+    .nosotros-carrusel {
+        min-height: 390px;
+    }
+
+    .tarjeta-identidad {
+        padding: 35px 28px;
+    }
+
+    .valores-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .objetivo-bloque {
+        padding: 30px 25px;
+    }
+
+    .cta-nosotros-botones {
+        width: 100%;
+
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .cta-nosotros-principal,
+    .cta-nosotros-secundario {
+        width: 100%;
+    }
+
+}
+
+/* ==========================================================
+   PÁGINA GALERÍA
+========================================================== */
+
+@media (max-width: 900px) {
+
+    .galeria-completa-encabezado {
+        align-items: flex-start;
+
+        flex-direction: column;
+    }
+
+    .galeria-completa-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .galeria-foto-doble {
+        grid-column: span 2;
+    }
+
+    .cta-galeria-contenido {
+        align-items: flex-start;
+
+        flex-direction: column;
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    .portada-galeria {
+        padding: 75px 0;
+    }
+
+    .introduccion-galeria {
+        padding: 75px 0 45px;
+    }
+
+    .galeria-completa {
+        padding: 35px 0 75px;
+    }
+
+    .galeria-completa-grid {
+        grid-template-columns: 1fr;
+        grid-auto-rows: 250px;
+    }
+
+    .galeria-foto-doble,
+    .galeria-foto-alta {
+        grid-column: span 1;
+        grid-row: span 1;
+    }
+
+    .galeria-foto-overlay {
+        opacity: 1;
+
+        background: rgba(0, 40, 100, 0.06);
+    }
+
+    .galeria-foto-overlay i {
+        width: 52px;
+        height: 52px;
+
+        opacity: 0.8;
+
+        transform: none;
+    }
+
+    .boton-portada-galeria {
+        width: 100%;
+    }
+
+    .cta-galeria-botones {
+        width: 100%;
+
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .cta-galeria-principal,
+    .cta-galeria-secundario {
+        width: 100%;
+    }
+
+}
+
+/* ==========================================================
+   PÁGINA CERTIFICACIONES
+========================================================== */
+
+@media (max-width: 1050px) {
+
+    .introduccion-certificaciones-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .certificaciones-completas-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .cta-certificaciones-contenido {
+        align-items: flex-start;
+
+        flex-direction: column;
+    }
+
+}
+
+
+@media (max-width: 650px) {
+
+    .portada-certificaciones {
+        padding: 75px 0;
+    }
+
+    .introduccion-certificaciones,
+    .catalogo-certificaciones {
+        padding: 75px 0;
+    }
+
+    .certificaciones-completas-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .certificacion-completa {
+        min-height: 350px;
+    }
+
+    .aviso-certificaciones-contenido {
+        grid-template-columns: 1fr;
+
+        text-align: center;
+    }
+
+    .aviso-certificaciones-icono {
+        margin: auto;
+    }
+
+    .boton-portada-certificaciones,
+    .cta-certificaciones-boton {
+        width: 100%;
+    }
+
+}
+
+/* ==========================================================
+   PÁGINA CONTACTO
+========================================================== */
+
+@media (max-width: 1050px) {
+
+    .contacto-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .canales-contacto-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .ubicacion-contacto-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+
+@media (max-width: 650px) {
+
+    .portada-contacto {
+        padding: 75px 0;
+    }
+
+    .seccion-contacto,
+    .canales-contacto,
+    .ubicacion-contacto {
+        padding: 75px 0;
+    }
+
+    .contacto-formulario-contenedor {
+        padding: 32px 22px;
+    }
+
+    .formulario-fila {
+        grid-template-columns: 1fr;
+    }
+
+    /* 16px evita que el iPhone haga zoom al tocar un campo */
+    .campo-formulario input,
+    .campo-formulario select,
+    .campo-formulario textarea {
+        font-size: 16px;
+    }
+
+    .canales-contacto-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .canal-contacto p {
+        min-height: auto;
+    }
+
+    .mapa-contacto,
+    .mapa-contacto iframe {
+        min-height: 330px;
+    }
+
+}

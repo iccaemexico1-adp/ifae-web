@@ -1,0 +1,231 @@
+/* ==========================================================
+   IFAE - ESTILOS GENERALES
+   Archivo: estilos.css
+   Basado en el Manual de Identidad
+========================================================== */
+
+@import url('variables.css');
+
+
+/*==========================================================
+RESET
+==========================================================*/
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+
+/*==========================================================
+DOCUMENTO
+==========================================================*/
+
+html{
+
+    scroll-behavior:smooth;
+
+}
+
+body{
+
+    font-family:var(--fuente-principal);
+
+    font-size:var(--texto-md);
+
+    color:var(--color-texto);
+
+    background:var(--color-blanco);
+
+    line-height:1.6;
+
+    overflow-x:hidden;
+
+}
+
+
+/*==========================================================
+CONTENEDOR
+==========================================================*/
+
+.contenedor{
+
+    width:90%;
+
+    max-width:var(--contenedor-maximo);
+
+    margin:auto;
+
+}
+
+
+/*==========================================================
+TIPOGRAFÍA
+==========================================================*/
+
+h1{
+
+    font-size:3.5rem;
+
+    font-weight:var(--peso-extra-bold);
+
+    color:var(--color-primario);
+
+}
+
+h2{
+
+    font-size:2.5rem;
+
+    color:var(--color-primario);
+
+}
+
+h3{
+
+    font-size:1.8rem;
+
+    color:var(--color-primario);
+
+}
+
+h4,h5,h6{
+
+    color:var(--color-primario);
+
+}
+
+p{
+
+    color:var(--color-texto);
+
+}
+
+
+/*==========================================================
+ENLACES
+==========================================================*/
+
+a{
+
+    text-decoration:none;
+
+    color:inherit;
+
+    transition:var(--transicion-normal);
+
+}
+
+
+/*==========================================================
+LISTAS
+==========================================================*/
+
+ul{
+
+    list-style:none;
+
+}
+
+
+/*==========================================================
+IMÁGENES
+==========================================================*/
+
+img{
+
+    display:block;
+
+    width:100%;
+
+    height:auto;
+
+}
+
+
+/*==========================================================
+BOTONES
+==========================================================*/
+
+button{
+
+    cursor:pointer;
+
+    border:none;
+
+    outline:none;
+
+    font-family:inherit;
+
+}
+
+
+/*==========================================================
+INPUTS
+==========================================================*/
+
+input,
+textarea,
+select{
+
+    font-family:inherit;
+
+    outline:none;
+
+}
+
+
+/*==========================================================
+SECCIONES
+==========================================================*/
+
+section{
+
+    padding:var(--espacio-xxl) 0;
+
+}
+
+
+/*==========================================================
+SELECCIÓN
+==========================================================*/
+
+::selection{
+
+    background:var(--color-acento);
+
+    color:var(--color-blanco);
+
+}
+
+
+/*==========================================================
+SCROLLBAR
+==========================================================*/
+
+::-webkit-scrollbar{
+
+    width:10px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:var(--color-gris-claro);
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:var(--color-primario);
+
+    border-radius:999px;
+
+}
+
+::-webkit-scrollbar-thumb:hover{
+
+    background:var(--color-secundario);
+
+}

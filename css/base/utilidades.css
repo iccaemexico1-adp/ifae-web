@@ -1,0 +1,209 @@
+/* ==========================================================
+   IFAE - UTILIDADES
+   Archivo: utilidades.css
+   Clases reutilizables para todo el proyecto.
+========================================================== */
+
+
+/*==========================================================
+    FLEXBOX
+==========================================================*/
+
+.flex{
+    display:flex;
+}
+
+.flex-center{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.flex-between{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.flex-column{
+    display:flex;
+    flex-direction:column;
+}
+
+
+/*==========================================================
+    GRID
+==========================================================*/
+
+.grid-2{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:40px;
+}
+
+.grid-3{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:30px;
+}
+
+.grid-4{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:25px;
+}
+
+
+/*==========================================================
+    TEXTO
+==========================================================*/
+
+.texto-centro{
+    text-align:center;
+}
+
+.texto-izquierda{
+    text-align:left;
+}
+
+.texto-derecha{
+    text-align:right;
+}
+
+
+/*==========================================================
+    TITULOS
+==========================================================*/
+
+.titulo-seccion{
+
+    font-size:2.6rem;
+
+    font-weight:var(--peso-extra-bold);
+
+    color:var(--color-primario);
+
+    margin-bottom:20px;
+
+}
+
+.subtitulo{
+
+    font-size:1.2rem;
+
+    color:var(--color-texto);
+
+    max-width:750px;
+
+    margin:auto;
+
+}
+
+
+/*==========================================================
+    BOTONES
+==========================================================*/
+
+.boton{
+
+    display:inline-flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:15px 35px;
+
+    border-radius:var(--radio-pill);
+
+    font-weight:var(--peso-semibold);
+
+    transition:var(--transicion-normal);
+
+}
+
+.boton-primario{
+
+    background:var(--color-primario);
+
+    color:var(--color-blanco);
+
+}
+
+.boton-primario:hover{
+
+    background:var(--color-primario-hover);
+
+    transform:translateY(-3px);
+
+    box-shadow:var(--sombra-md);
+
+}
+
+.boton-secundario{
+
+    background:var(--color-acento);
+
+    color:var(--color-blanco);
+
+}
+
+.boton-secundario:hover{
+
+    background:var(--color-acento-hover);
+
+    transform:translateY(-3px);
+
+    box-shadow:var(--sombra-md);
+
+}
+
+
+/*==========================================================
+    ESPACIADOS
+==========================================================*/
+
+.mt-1{
+    margin-top:var(--espacio-sm);
+}
+
+.mt-2{
+    margin-top:var(--espacio-md);
+}
+
+.mt-3{
+    margin-top:var(--espacio-lg);
+}
+
+.mt-4{
+    margin-top:var(--espacio-xl);
+}
+
+.mb-1{
+    margin-bottom:var(--espacio-sm);
+}
+
+.mb-2{
+    margin-bottom:var(--espacio-md);
+}
+
+.mb-3{
+    margin-bottom:var(--espacio-lg);
+}
+
+.mb-4{
+    margin-bottom:var(--espacio-xl);
+}
+
+
+/*==========================================================
+    VISIBILIDAD
+==========================================================*/
+
+.oculto{
+    display:none;
+}
+
+.visible{
+    display:block;
+}
