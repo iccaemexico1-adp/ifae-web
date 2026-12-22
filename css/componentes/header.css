@@ -29,17 +29,19 @@
 }
 
 .barra-mensaje {
-    font-size: 0.82rem;
+    font-size: 0.78rem;
     font-weight: var(--peso-medium);
+
+    white-space: nowrap;
 }
 
 .barra-contacto {
     display: flex;
     align-items: center;
 
-    gap: 28px;
+    gap: 22px;
 
-    font-size: 0.82rem;
+    font-size: 0.78rem;
 }
 
 .barra-contacto a,
@@ -50,10 +52,34 @@
     gap: 7px;
 
     color: var(--color-blanco);
+
+    white-space: nowrap;
 }
 
 .barra-contacto a:hover {
     color: var(--color-acento);
+}
+
+/* Con cuatro datos de contacto, el mensaje solo cabe en pantallas anchas */
+@media (max-width: 1500px) {
+
+    .barra-mensaje {
+        display: none;
+    }
+
+    .barra-superior-contenido {
+        justify-content: center;
+    }
+
+}
+
+/* En tableta la ubicacion se deja en el footer y en Contacto */
+@media (max-width: 1150px) {
+
+    .barra-contacto .barra-ubicacion {
+        display: none;
+    }
+
 }
 
 
